@@ -1,0 +1,3144 @@
+{
+ "v7/A_seed42": {
+  "run": "A",
+  "seed": 42,
+  "label": "general only, r=32",
+  "domains": [
+   "general"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "train_clips": 10419,
+  "val_clips": {
+   "general": 1273
+  },
+  "best_step": 3750,
+  "total_steps": 4750,
+  "max_steps": 6515,
+  "early_stopped_at": 4750,
+  "training_hours": 4.83,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14"
+ },
+ "v7/B_seed123": {
+  "run": "B",
+  "seed": 123,
+  "label": "B2B only, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "train_clips": 4773,
+  "val_clips": {
+   "b2b": 429
+  },
+  "best_step": 2000,
+  "total_steps": 2985,
+  "max_steps": 2985,
+  "early_stopped_at": 2985,
+  "training_hours": 2.22,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14"
+ },
+ "v7/B_seed2026": {
+  "run": "B",
+  "seed": 2026,
+  "label": "B2B only, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "train_clips": 4773,
+  "val_clips": {
+   "b2b": 429
+  },
+  "best_step": 2250,
+  "total_steps": 2985,
+  "max_steps": 2985,
+  "early_stopped_at": null,
+  "training_hours": 2.23,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14"
+ },
+ "v7/B_seed42": {
+  "run": "B",
+  "seed": 42,
+  "label": "B2B only, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "train_clips": 4773,
+  "val_clips": {
+   "b2b": 429
+  },
+  "best_step": 750,
+  "total_steps": 2985,
+  "training_hours": 2.22,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "gradient_checkpointing": true
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14"
+ },
+ "v7/C_seed42": {
+  "run": "C",
+  "seed": 42,
+  "label": "combined, r=32",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "best_step": 3250,
+  "total_steps": 4250,
+  "max_steps": 9495,
+  "early_stopped_at": 4250,
+  "training_hours": 6.06,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14"
+ },
+ "v7/D_seed42": {
+  "run": "D",
+  "seed": 42,
+  "label": "combined, r=8",
+  "rank": 8,
+  "status": "stopped early, not evaluated",
+  "last_step": 6250,
+  "max_steps": 9495,
+  "best_step": 2750,
+  "validation_history": [
+   {
+    "step": 250,
+    "selection_wer": 0.6051054357809882,
+    "wer_b2b": 0.7015057573073517,
+    "wer_general": 0.5087051142546246
+   },
+   {
+    "step": 500,
+    "selection_wer": 0.5229159016440317,
+    "wer_b2b": 0.6510186005314438,
+    "wer_general": 0.3948132027566195
+   },
+   {
+    "step": 750,
+    "selection_wer": 0.45940713597050487,
+    "wer_b2b": 0.558458813108946,
+    "wer_general": 0.3603554588320638
+   },
+   {
+    "step": 1000,
+    "selection_wer": 0.44293927077640843,
+    "wer_b2b": 0.5478299379982285,
+    "wer_general": 0.3380486035545883
+   },
+   {
+    "step": 1250,
+    "selection_wer": 0.41216680754327584,
+    "wer_b2b": 0.5124003542958371,
+    "wer_general": 0.31193326079071454
+   },
+   {
+    "step": 1500,
+    "selection_wer": 0.3952726179243237,
+    "wer_b2b": 0.48804251550044286,
+    "wer_general": 0.3025027203482046
+   },
+   {
+    "step": 1750,
+    "selection_wer": 0.401163171738064,
+    "wer_b2b": 0.5150575730735164,
+    "wer_general": 0.28726877040261156
+   },
+   {
+    "step": 2000,
+    "selection_wer": 0.41094437767396497,
+    "wer_b2b": 0.5389725420726307,
+    "wer_general": 0.28291621327529926
+   },
+   {
+    "step": 2250,
+    "selection_wer": 0.3937000044656439,
+    "wer_b2b": 0.5097431355181576,
+    "wer_general": 0.2776568734131302
+   },
+   {
+    "step": 2500,
+    "selection_wer": 0.3787035528855931,
+    "wer_b2b": 0.4782993799822852,
+    "wer_general": 0.279107725788901
+   },
+   {
+    "step": 2750,
+    "selection_wer": 0.34736348703180214,
+    "wer_b2b": 0.4295837023914969,
+    "wer_general": 0.2651432716721074
+   },
+   {
+    "step": 3000,
+    "wer_b2b": 0.5225863596102746,
+    "wer_general": 0.2729416031918752,
+    "selection_wer": 0.3977639814010749
+   },
+   {
+    "step": 3250,
+    "wer_b2b": 0.5013286093888397,
+    "wer_general": 0.2640551323902793,
+    "selection_wer": 0.38269187088955947
+   },
+   {
+    "step": 3500,
+    "wer_b2b": 0.4685562444641275,
+    "wer_general": 0.2616974972796518,
+    "selection_wer": 0.36512687087188966
+   },
+   {
+    "step": 3750,
+    "wer_b2b": 0.4685562444641275,
+    "wer_general": 0.2600652883569097,
+    "selection_wer": 0.3643107664105186
+   },
+   {
+    "step": 4000,
+    "wer_b2b": 0.466784765279008,
+    "wer_general": 0.2578890097932535,
+    "selection_wer": 0.36233688753613075
+   },
+   {
+    "step": 4250,
+    "wer_b2b": 0.4920283436669619,
+    "wer_general": 0.2736670293797606,
+    "selection_wer": 0.38284768652336126
+   },
+   {
+    "step": 4500,
+    "wer_b2b": 0.5225863596102746,
+    "wer_general": 0.2887196227783823,
+    "selection_wer": 0.4056529911943284
+   },
+   {
+    "step": 4750,
+    "wer_b2b": 0.5921169176262179,
+    "wer_general": 0.30195865070729055,
+    "selection_wer": 0.4470377841667542
+   },
+   {
+    "step": 5000,
+    "wer_b2b": 0.5,
+    "wer_general": 0.24954660863257164,
+    "selection_wer": 0.3747733043162858
+   },
+   {
+    "step": 5250,
+    "wer_b2b": 0.44154118689105404,
+    "wer_general": 0.2624229234675372,
+    "selection_wer": 0.3519820551792956
+   },
+   {
+    "step": 5500,
+    "wer_b2b": 0.504428697962799,
+    "wer_general": 0.25081610446137104,
+    "selection_wer": 0.377622401212085
+   },
+   {
+    "step": 5750,
+    "wer_b2b": 0.5544729849424269,
+    "wer_general": 0.2994196590496917,
+    "selection_wer": 0.4269463219960593
+   },
+   {
+    "step": 6000,
+    "wer_b2b": 0.5141718334809566,
+    "wer_general": 0.32752992383025026,
+    "selection_wer": 0.42085087865560344
+   }
+  ]
+ },
+ "v7/E_seed123": {
+  "run": "E",
+  "seed": 123,
+  "label": "combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "best_step": 1250,
+  "total_steps": 2250,
+  "max_steps": 9495,
+  "early_stopped_at": 2250,
+  "training_hours": 3.2,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14"
+ },
+ "v7/E_seed2026": {
+  "run": "E",
+  "seed": 2026,
+  "label": "combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "best_step": 2000,
+  "total_steps": 3000,
+  "max_steps": 9495,
+  "early_stopped_at": 3000,
+  "training_hours": 4.24,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14"
+ },
+ "v7/E_seed42": {
+  "run": "E",
+  "seed": 42,
+  "label": "combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "best_step": 2000,
+  "total_steps": 3000,
+  "max_steps": 9495,
+  "early_stopped_at": 3000,
+  "training_hours": 4.28,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14"
+ },
+ "v7/Q_seed123": {
+  "run": "Q",
+  "seed": 123,
+  "label": "Qwen3-ASR-1.7B combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "train_hours_audio": 13.607,
+  "val_hours_audio": 1.358,
+  "train_by_domain": {
+   "general": 10419,
+   "b2b": 4773
+  },
+  "best_step": 4500,
+  "total_steps": 5500,
+  "max_steps": 9495,
+  "early_stopped_at": 5500,
+  "training_hours": 3.95,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "Qwen/Qwen3-ASR-1.7B",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "o_proj",
+   "fc1",
+   "fc2",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 89391104,
+  "total_params": 2127443584,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 13.01,
+  "split_sha256": "2da79190dfb20e9df07f9913d3c2e567b265d8604b068312e9e81e4a080fdce8",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.591674047829938,
+    "wer_general": 0.501088139281828,
+    "selection_wer": 0.546381093555883
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.5283436669619131,
+    "wer_general": 0.40696409140369966,
+    "selection_wer": 0.46765387918280643
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.48892825509300264,
+    "wer_general": 0.35491476242292347,
+    "selection_wer": 0.4219215087579631
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.41895482728077943,
+    "wer_general": 0.3222705839680812,
+    "selection_wer": 0.3706127056244303
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.39769707705934454,
+    "wer_general": 0.31701124410591225,
+    "selection_wer": 0.35735416058262837
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.37688219663418954,
+    "wer_general": 0.30467899891186073,
+    "selection_wer": 0.34078059777302516
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.3733392382639504,
+    "wer_general": 0.2923467537178092,
+    "selection_wer": 0.3328429959908798
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.295837023914969,
+    "wer_general": 0.28581791802684076,
+    "selection_wer": 0.2908274709709049
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.30646589902568644,
+    "wer_general": 0.26786361987667756,
+    "selection_wer": 0.28716475945118203
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.3317094774136404,
+    "wer_general": 0.2733043162858179,
+    "selection_wer": 0.30250689684972915
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.3445527015057573,
+    "wer_general": 0.2656873413130214,
+    "selection_wer": 0.3051200214093893
+   },
+   {
+    "step": 3000,
+    "wer_b2b": 0.27812223206377323,
+    "wer_general": 0.2542618788538266,
+    "selection_wer": 0.2661920554587999
+   },
+   {
+    "step": 3250,
+    "wer_b2b": 0.28520814880425155,
+    "wer_general": 0.25480594849474064,
+    "selection_wer": 0.2700070486494961
+   },
+   {
+    "step": 3500,
+    "wer_b2b": 0.26970770593445526,
+    "wer_general": 0.2566195139644541,
+    "selection_wer": 0.26316360994945465
+   },
+   {
+    "step": 3750,
+    "wer_b2b": 0.27723649247121346,
+    "wer_general": 0.24882118244468626,
+    "selection_wer": 0.26302883745794986
+   },
+   {
+    "step": 4000,
+    "wer_b2b": 0.2865367581930912,
+    "wer_general": 0.2383025027203482,
+    "selection_wer": 0.2624196304567197
+   },
+   {
+    "step": 4250,
+    "wer_b2b": 0.31178033658104515,
+    "wer_general": 0.24591947769314473,
+    "selection_wer": 0.27884990713709495
+   },
+   {
+    "step": 4500,
+    "wer_b2b": 0.2595217006200177,
+    "wer_general": 0.259702575262967,
+    "selection_wer": 0.25961213794149235
+   },
+   {
+    "step": 4750,
+    "wer_b2b": 0.2976085031000886,
+    "wer_general": 0.23793978962640552,
+    "selection_wer": 0.26777414636324703
+   },
+   {
+    "step": 5000,
+    "wer_b2b": 0.2976085031000886,
+    "wer_general": 0.26260428001450853,
+    "selection_wer": 0.28010639155729855
+   },
+   {
+    "step": 5250,
+    "wer_b2b": 0.2745792736935341,
+    "wer_general": 0.2613347841857091,
+    "selection_wer": 0.2679570289396216
+   },
+   {
+    "step": 5500,
+    "wer_b2b": 0.2528786536758193,
+    "wer_general": 0.2805585781646717,
+    "selection_wer": 0.2667186159202455
+   }
+  ]
+ },
+ "v7/Q_seed2026": {
+  "run": "Q",
+  "seed": 2026,
+  "label": "Qwen3-ASR-1.7B combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "train_hours_audio": 13.607,
+  "val_hours_audio": 1.358,
+  "train_by_domain": {
+   "general": 10419,
+   "b2b": 4773
+  },
+  "best_step": 3500,
+  "total_steps": 4500,
+  "max_steps": 9495,
+  "early_stopped_at": 4500,
+  "training_hours": 3.0,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "Qwen/Qwen3-ASR-1.7B",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "o_proj",
+   "fc1",
+   "fc2",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 89391104,
+  "total_params": 2127443584,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 13.01,
+  "split_sha256": "2da79190dfb20e9df07f9913d3c2e567b265d8604b068312e9e81e4a080fdce8",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.6147032772364924,
+    "wer_general": 0.4726151614073268,
+    "selection_wer": 0.5436592193219096
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.5053144375553588,
+    "wer_general": 0.40369967355821545,
+    "selection_wer": 0.4545070555567871
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.4534986713906112,
+    "wer_general": 0.35727239753355094,
+    "selection_wer": 0.40538553446208103
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.4034543844109832,
+    "wer_general": 0.328436706565107,
+    "selection_wer": 0.3659455454880451
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.38396811337466785,
+    "wer_general": 0.31302140007254264,
+    "selection_wer": 0.34849475672360525
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.4636846767050487,
+    "wer_general": 0.2954298150163221,
+    "selection_wer": 0.3795572458606854
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.3618246235606732,
+    "wer_general": 0.2874501269495829,
+    "selection_wer": 0.32463737525512804
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.3596102745792737,
+    "wer_general": 0.31284004352557127,
+    "selection_wer": 0.33622515905242245
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.3255093002657219,
+    "wer_general": 0.27529923830250275,
+    "selection_wer": 0.30040426928411235
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.33480956598759964,
+    "wer_general": 0.2870874138556402,
+    "selection_wer": 0.31094848992161994
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.2883082373782108,
+    "wer_general": 0.2676822633297062,
+    "selection_wer": 0.2779952503539585
+   },
+   {
+    "step": 3000,
+    "wer_b2b": 0.3046944198405669,
+    "wer_general": 0.2573449401523395,
+    "selection_wer": 0.28101967999645316
+   },
+   {
+    "step": 3250,
+    "wer_b2b": 0.27192205491585475,
+    "wer_general": 0.2529923830250272,
+    "selection_wer": 0.26245721897044094
+   },
+   {
+    "step": 3500,
+    "wer_b2b": 0.2537643932683791,
+    "wer_general": 0.24845846935074356,
+    "selection_wer": 0.2511114313095613
+   },
+   {
+    "step": 3750,
+    "wer_b2b": 0.2865367581930912,
+    "wer_general": 0.24918389553862894,
+    "selection_wer": 0.2678603268658601
+   },
+   {
+    "step": 4000,
+    "wer_b2b": 0.2976085031000886,
+    "wer_general": 0.24845846935074356,
+    "selection_wer": 0.27303348622541607
+   },
+   {
+    "step": 4250,
+    "wer_b2b": 0.2683790965456156,
+    "wer_general": 0.24519405150525933,
+    "selection_wer": 0.2567865740254375
+   },
+   {
+    "step": 4500,
+    "wer_b2b": 0.2745792736935341,
+    "wer_general": 0.24591947769314473,
+    "selection_wer": 0.2602493756933394
+   }
+  ]
+ },
+ "v7/Q_seed42": {
+  "run": "Q",
+  "seed": 42,
+  "label": "Qwen3-ASR-1.7B combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "train_hours_audio": 13.607,
+  "val_hours_audio": 1.358,
+  "train_by_domain": {
+   "general": 10419,
+   "b2b": 4773
+  },
+  "best_step": 6000,
+  "total_steps": 7000,
+  "max_steps": 9495,
+  "early_stopped_at": 7000,
+  "training_hours": 4.88,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "Qwen/Qwen3-ASR-1.7B",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "o_proj",
+   "fc1",
+   "fc2",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 89391104,
+  "total_params": 2127443584,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 13.02,
+  "split_sha256": "2da79190dfb20e9df07f9913d3c2e567b265d8604b068312e9e81e4a080fdce8",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5814880425155005,
+    "wer_general": 0.48549147624229233,
+    "selection_wer": 0.5334897593788964
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.4481842338352524,
+    "wer_general": 0.3940877765687341,
+    "selection_wer": 0.42113600520199324
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.42515500442869797,
+    "wer_general": 0.3520130576713819,
+    "selection_wer": 0.3885840310500399
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.41984056687333926,
+    "wer_general": 0.32499093217265146,
+    "selection_wer": 0.3724157495229954
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.4269264836138175,
+    "wer_general": 0.31682988755894087,
+    "selection_wer": 0.3718781855863792
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.3441098317094774,
+    "wer_general": 0.29778745012694957,
+    "selection_wer": 0.3209486409182135
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.3662533215234721,
+    "wer_general": 0.28890097932535364,
+    "selection_wer": 0.3275771504244129
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.36891054030115145,
+    "wer_general": 0.2863619876677548,
+    "selection_wer": 0.3276362639844531
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.3436669619131975,
+    "wer_general": 0.27421109902067464,
+    "selection_wer": 0.30893903046693605
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.32860938883968116,
+    "wer_general": 0.27529923830250275,
+    "selection_wer": 0.3019543135710919
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.29805137289636846,
+    "wer_general": 0.2622415669205658,
+    "selection_wer": 0.28014646990846714
+   },
+   {
+    "step": 3000,
+    "wer_b2b": 0.3051372896368468,
+    "wer_general": 0.26332970620239393,
+    "selection_wer": 0.2842334979196204
+   },
+   {
+    "step": 3250,
+    "wer_b2b": 0.3069087688219663,
+    "wer_general": 0.2733043162858179,
+    "selection_wer": 0.2901065425538921
+   },
+   {
+    "step": 3500,
+    "wer_b2b": 0.2807794508414526,
+    "wer_general": 0.25988393180993835,
+    "selection_wer": 0.27033169132569546
+   },
+   {
+    "step": 3750,
+    "wer_b2b": 0.30646589902568644,
+    "wer_general": 0.2533550961189699,
+    "selection_wer": 0.27991049757232817
+   },
+   {
+    "step": 4000,
+    "wer_b2b": 0.28742249778565104,
+    "wer_general": 0.25281102647805587,
+    "selection_wer": 0.2701167621318534
+   },
+   {
+    "step": 4250,
+    "wer_b2b": 0.2914083259521701,
+    "wer_general": 0.2535364526659412,
+    "selection_wer": 0.27247238930905565
+   },
+   {
+    "step": 4500,
+    "wer_b2b": 0.29052258635961026,
+    "wer_general": 0.250272034820457,
+    "selection_wer": 0.27039731059003363
+   },
+   {
+    "step": 4750,
+    "wer_b2b": 0.3069087688219663,
+    "wer_general": 0.24138556401886108,
+    "selection_wer": 0.2741471664204137
+   },
+   {
+    "step": 5000,
+    "wer_b2b": 0.28255093002657217,
+    "wer_general": 0.24084149437794705,
+    "selection_wer": 0.2616962122022596
+   },
+   {
+    "step": 5250,
+    "wer_b2b": 0.2838795394154119,
+    "wer_general": 0.2410228509249184,
+    "selection_wer": 0.26245119517016513
+   },
+   {
+    "step": 5500,
+    "wer_b2b": 0.25730735163861823,
+    "wer_general": 0.2482771128037722,
+    "selection_wer": 0.25279223222119523
+   },
+   {
+    "step": 5750,
+    "wer_b2b": 0.25730735163861823,
+    "wer_general": 0.24156692056583243,
+    "selection_wer": 0.24943713610222534
+   },
+   {
+    "step": 6000,
+    "wer_b2b": 0.2524357838795394,
+    "wer_general": 0.24156692056583243,
+    "selection_wer": 0.24700135222268593
+   },
+   {
+    "step": 6250,
+    "wer_b2b": 0.27236492471213464,
+    "wer_general": 0.23975335509611898,
+    "selection_wer": 0.2560591399041268
+   },
+   {
+    "step": 6500,
+    "wer_b2b": 0.2595217006200177,
+    "wer_general": 0.259702575262967,
+    "selection_wer": 0.25961213794149235
+   },
+   {
+    "step": 6750,
+    "wer_b2b": 0.275022143489814,
+    "wer_general": 0.23612622415669204,
+    "selection_wer": 0.25557418382325303
+   },
+   {
+    "step": 7000,
+    "wer_b2b": 0.2577502214348981,
+    "wer_general": 0.2611534276387378,
+    "selection_wer": 0.2594518245368179
+   }
+  ]
+ },
+ "v7h/A_seed42": {
+  "run": "A",
+  "seed": 42,
+  "label": "general only, r=32",
+  "domains": [
+   "general"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "train_clips": 10419,
+  "val_clips": {
+   "general": 1273
+  },
+  "train_hours_audio": 7.736,
+  "val_hours_audio": 0.949,
+  "train_by_domain": {
+   "general": 10419
+  },
+  "best_step": 3500,
+  "total_steps": 4500,
+  "max_steps": 6515,
+  "early_stopped_at": 4500,
+  "training_hours": 5.25,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "selection_wer": 0.4303616183315431,
+    "wer_general": 0.4303616183315431
+   },
+   {
+    "step": 500,
+    "selection_wer": 0.46616541353383456,
+    "wer_general": 0.46616541353383456
+   },
+   {
+    "step": 750,
+    "selection_wer": 0.4867525957751522,
+    "wer_general": 0.4867525957751522
+   },
+   {
+    "step": 1000,
+    "selection_wer": 0.32151808091657713,
+    "wer_general": 0.32151808091657713
+   },
+   {
+    "step": 1250,
+    "selection_wer": 0.31525241675617616,
+    "wer_general": 0.31525241675617616
+   },
+   {
+    "step": 1500,
+    "selection_wer": 0.2713927676333691,
+    "wer_general": 0.2713927676333691
+   },
+   {
+    "step": 1750,
+    "selection_wer": 0.3317221625492302,
+    "wer_general": 0.3317221625492302
+   },
+   {
+    "step": 2000,
+    "selection_wer": 0.26512710347296814,
+    "wer_general": 0.26512710347296814
+   },
+   {
+    "step": 2250,
+    "selection_wer": 0.2545649838882922,
+    "wer_general": 0.2545649838882922
+   },
+   {
+    "step": 2500,
+    "selection_wer": 0.2798066595059076,
+    "wer_general": 0.2798066595059076
+   },
+   {
+    "step": 2750,
+    "selection_wer": 0.24704618689581095,
+    "wer_general": 0.24704618689581095
+   },
+   {
+    "step": 3000,
+    "selection_wer": 0.24955245255997136,
+    "wer_general": 0.24955245255997136
+   },
+   {
+    "step": 3250,
+    "wer_general": 0.29359112065878984,
+    "selection_wer": 0.29359112065878984
+   },
+   {
+    "step": 3500,
+    "wer_general": 0.23487289652703186,
+    "selection_wer": 0.23487289652703186
+   },
+   {
+    "step": 3750,
+    "wer_general": 0.24024346580737557,
+    "selection_wer": 0.24024346580737557
+   },
+   {
+    "step": 4000,
+    "wer_general": 0.24758324382384533,
+    "selection_wer": 0.24758324382384533
+   },
+   {
+    "step": 4250,
+    "wer_general": 0.25420694593626925,
+    "selection_wer": 0.25420694593626925
+   },
+   {
+    "step": 4500,
+    "wer_general": 0.24901539563193698,
+    "selection_wer": 0.24901539563193698
+   }
+  ]
+ },
+ "v7h/B25_seed123": {
+  "run": "B25",
+  "seed": 123,
+  "label": "B2B only, 25% of the business data, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "data_fraction": 0.25,
+  "train_clips": 1194,
+  "val_clips": {
+   "b2b": 429
+  },
+  "train_hours_audio": 1.458,
+  "val_hours_audio": 0.409,
+  "train_by_domain": {
+   "b2b": 1194
+  },
+  "best_step": 750,
+  "total_steps": 750,
+  "max_steps": 750,
+  "early_stopped_at": null,
+  "training_hours": 0.55,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5685413005272407,
+    "selection_wer": 0.5685413005272407
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.4428822495606327,
+    "selection_wer": 0.4428822495606327
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.4310193321616872,
+    "selection_wer": 0.4310193321616872
+   }
+  ]
+ },
+ "v7h/B25_seed2026": {
+  "run": "B25",
+  "seed": 2026,
+  "label": "B2B only, 25% of the business data, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "data_fraction": 0.25,
+  "train_clips": 1194,
+  "val_clips": {
+   "b2b": 429
+  },
+  "train_hours_audio": 1.458,
+  "val_hours_audio": 0.409,
+  "train_by_domain": {
+   "b2b": 1194
+  },
+  "best_step": 750,
+  "total_steps": 750,
+  "max_steps": 750,
+  "early_stopped_at": null,
+  "training_hours": 0.56,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5338312829525483,
+    "selection_wer": 0.5338312829525483
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.43233743409490333,
+    "selection_wer": 0.43233743409490333
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.4116871704745167,
+    "selection_wer": 0.4116871704745167
+   }
+  ]
+ },
+ "v7h/B25_seed42": {
+  "run": "B25",
+  "seed": 42,
+  "label": "B2B only, 25% of the business data, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "data_fraction": 0.25,
+  "train_clips": 1194,
+  "val_clips": {
+   "b2b": 429
+  },
+  "train_hours_audio": 1.458,
+  "val_hours_audio": 0.409,
+  "train_by_domain": {
+   "b2b": 1194
+  },
+  "best_step": 750,
+  "total_steps": 750,
+  "max_steps": 750,
+  "early_stopped_at": null,
+  "training_hours": 0.56,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5184534270650264,
+    "selection_wer": 0.5184534270650264
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.5219683655536028,
+    "selection_wer": 0.5219683655536028
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.4310193321616872,
+    "selection_wer": 0.4310193321616872
+   }
+  ]
+ },
+ "v7h/B50_seed123": {
+  "run": "B50",
+  "seed": 123,
+  "label": "B2B only, 50% of the business data, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "data_fraction": 0.5,
+  "train_clips": 2388,
+  "val_clips": {
+   "b2b": 429
+  },
+  "train_hours_audio": 2.923,
+  "val_hours_audio": 0.409,
+  "train_by_domain": {
+   "b2b": 2388
+  },
+  "best_step": 1250,
+  "total_steps": 1495,
+  "max_steps": 1495,
+  "early_stopped_at": null,
+  "training_hours": 1.11,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5452548330404218,
+    "selection_wer": 0.5452548330404218
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.4275043936731107,
+    "selection_wer": 0.4275043936731107
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.4024604569420035,
+    "selection_wer": 0.4024604569420035
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.3897188049209139,
+    "selection_wer": 0.3897188049209139
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.38796133567662566,
+    "selection_wer": 0.38796133567662566
+   },
+   {
+    "step": 1495,
+    "wer_b2b": 0.38796133567662566,
+    "selection_wer": 0.38796133567662566
+   }
+  ]
+ },
+ "v7h/B50_seed2026": {
+  "run": "B50",
+  "seed": 2026,
+  "label": "B2B only, 50% of the business data, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "data_fraction": 0.5,
+  "train_clips": 2388,
+  "val_clips": {
+   "b2b": 429
+  },
+  "train_hours_audio": 2.923,
+  "val_hours_audio": 0.409,
+  "train_by_domain": {
+   "b2b": 2388
+  },
+  "best_step": 1495,
+  "total_steps": 1495,
+  "max_steps": 1495,
+  "early_stopped_at": null,
+  "training_hours": 1.24,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "selection_wer": 0.616871704745167,
+    "wer_b2b": 0.616871704745167
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.4477152899824253,
+    "selection_wer": 0.4477152899824253
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.413884007029877,
+    "selection_wer": 0.413884007029877
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.40421792618629176,
+    "selection_wer": 0.40421792618629176
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.4024604569420035,
+    "selection_wer": 0.4024604569420035
+   },
+   {
+    "step": 1495,
+    "wer_b2b": 0.3989455184534271,
+    "selection_wer": 0.3989455184534271
+   }
+  ]
+ },
+ "v7h/B50_seed42": {
+  "run": "B50",
+  "seed": 42,
+  "label": "B2B only, 50% of the business data, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "data_fraction": 0.5,
+  "train_clips": 2388,
+  "val_clips": {
+   "b2b": 429
+  },
+  "train_hours_audio": 2.923,
+  "val_hours_audio": 0.409,
+  "train_by_domain": {
+   "b2b": 2388
+  },
+  "best_step": 1250,
+  "total_steps": 1495,
+  "max_steps": 1495,
+  "early_stopped_at": null,
+  "training_hours": 1.11,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5065905096660809,
+    "selection_wer": 0.5065905096660809
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.4428822495606327,
+    "selection_wer": 0.4428822495606327
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.4099297012302285,
+    "selection_wer": 0.4099297012302285
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.4055360281195079,
+    "selection_wer": 0.4055360281195079
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.39630931458699475,
+    "selection_wer": 0.39630931458699475
+   },
+   {
+    "step": 1495,
+    "wer_b2b": 0.4090509666080844,
+    "selection_wer": 0.4090509666080844
+   }
+  ]
+ },
+ "v7h/B_seed123": {
+  "run": "B",
+  "seed": 123,
+  "label": "B2B only, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "data_fraction": 1.0,
+  "train_clips": 4773,
+  "val_clips": {
+   "b2b": 429
+  },
+  "train_hours_audio": 5.87,
+  "val_hours_audio": 0.409,
+  "train_by_domain": {
+   "b2b": 4773
+  },
+  "best_step": 2000,
+  "total_steps": 2985,
+  "max_steps": 2985,
+  "early_stopped_at": 2985,
+  "training_hours": 2.28,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "selection_wer": 0.5193321616871704,
+    "wer_b2b": 0.5193321616871704
+   },
+   {
+    "step": 500,
+    "selection_wer": 0.42926186291739893,
+    "wer_b2b": 0.42926186291739893
+   },
+   {
+    "step": 750,
+    "selection_wer": 0.4384885764499121,
+    "wer_b2b": 0.4384885764499121
+   },
+   {
+    "step": 1000,
+    "selection_wer": 0.4028998242530756,
+    "wer_b2b": 0.4028998242530756
+   },
+   {
+    "step": 1250,
+    "selection_wer": 0.37478031634446396,
+    "wer_b2b": 0.37478031634446396
+   },
+   {
+    "step": 1500,
+    "selection_wer": 0.36687170474516695,
+    "wer_b2b": 0.36687170474516695
+   },
+   {
+    "step": 1750,
+    "selection_wer": 0.38796133567662566,
+    "wer_b2b": 0.38796133567662566
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.36115992970123023,
+    "selection_wer": 0.36115992970123023
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.37214411247803164,
+    "selection_wer": 0.37214411247803164
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.3664323374340949,
+    "selection_wer": 0.3664323374340949
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.36115992970123023,
+    "selection_wer": 0.36115992970123023
+   },
+   {
+    "step": 2985,
+    "wer_b2b": 0.36291739894551844,
+    "selection_wer": 0.36291739894551844
+   }
+  ]
+ },
+ "v7h/B_seed2026": {
+  "run": "B",
+  "seed": 2026,
+  "label": "B2B only, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "data_fraction": 1.0,
+  "train_clips": 4773,
+  "val_clips": {
+   "b2b": 429
+  },
+  "train_hours_audio": 5.87,
+  "val_hours_audio": 0.409,
+  "train_by_domain": {
+   "b2b": 4773
+  },
+  "best_step": 2250,
+  "total_steps": 2985,
+  "max_steps": 2985,
+  "early_stopped_at": null,
+  "training_hours": 2.22,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5448154657293497,
+    "selection_wer": 0.5448154657293497
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.3914762741652021,
+    "selection_wer": 0.3914762741652021
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.3695079086115993,
+    "selection_wer": 0.3695079086115993
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.46265377855887524,
+    "selection_wer": 0.46265377855887524
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.3624780316344464,
+    "selection_wer": 0.3624780316344464
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.37653778558875217,
+    "selection_wer": 0.37653778558875217
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.3409490333919156,
+    "selection_wer": 0.3409490333919156
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.34182776801405973,
+    "selection_wer": 0.34182776801405973
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.3264499121265378,
+    "selection_wer": 0.3264499121265378
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.3295254833040422,
+    "selection_wer": 0.3295254833040422
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.3312829525483304,
+    "selection_wer": 0.3312829525483304
+   },
+   {
+    "step": 2985,
+    "wer_b2b": 0.3312829525483304,
+    "selection_wer": 0.3312829525483304
+   }
+  ]
+ },
+ "v7h/B_seed42": {
+  "run": "B",
+  "seed": 42,
+  "label": "B2B only, r=32",
+  "domains": [
+   "b2b"
+  ],
+  "rank": 32,
+  "alpha": 64,
+  "train_clips": 4773,
+  "val_clips": {
+   "b2b": 429
+  },
+  "train_hours_audio": 5.87,
+  "val_hours_audio": 0.409,
+  "train_by_domain": {
+   "b2b": 4773
+  },
+  "best_step": 1500,
+  "total_steps": 2500,
+  "max_steps": 2985,
+  "early_stopped_at": 2500,
+  "training_hours": 1.89,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 24576000,
+  "total_params": 833454080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.62,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5289982425307557,
+    "selection_wer": 0.5289982425307557
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.4187170474516696,
+    "selection_wer": 0.4187170474516696
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.4942882249560633,
+    "selection_wer": 0.4942882249560633
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.4367311072056239,
+    "selection_wer": 0.4367311072056239
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.4507908611599297,
+    "selection_wer": 0.4507908611599297
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.3655536028119508,
+    "selection_wer": 0.3655536028119508
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.4468365553602812,
+    "selection_wer": 0.4468365553602812
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.4951669595782074,
+    "selection_wer": 0.4951669595782074
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.421792618629174,
+    "selection_wer": 0.421792618629174
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.4024604569420035,
+    "selection_wer": 0.4024604569420035
+   }
+  ]
+ },
+ "v7h/E_seed123": {
+  "run": "E",
+  "seed": 123,
+  "label": "combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "train_hours_audio": 13.607,
+  "val_hours_audio": 1.358,
+  "train_by_domain": {
+   "general": 10419,
+   "b2b": 4773
+  },
+  "best_step": 2750,
+  "total_steps": 3750,
+  "max_steps": 9495,
+  "early_stopped_at": 3750,
+  "training_hours": 5.44,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 49152000,
+  "total_params": 858030080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.93,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "selection_wer": 0.49794592242594937,
+    "wer_b2b": 0.5716168717047452,
+    "wer_general": 0.4242749731471536
+   },
+   {
+    "step": 500,
+    "selection_wer": 0.3984661157035194,
+    "wer_b2b": 0.45035149384885764,
+    "wer_general": 0.34658073755818114
+   },
+   {
+    "step": 750,
+    "selection_wer": 0.37927065655602726,
+    "wer_b2b": 0.44507908611599295,
+    "wer_general": 0.3134622269960616
+   },
+   {
+    "step": 1000,
+    "selection_wer": 0.40118899747485715,
+    "wer_b2b": 0.5136203866432337,
+    "wer_general": 0.2887576083064805
+   },
+   {
+    "step": 1250,
+    "selection_wer": 0.3896754659684612,
+    "wer_b2b": 0.5004393673110721,
+    "wer_general": 0.2789115646258503
+   },
+   {
+    "step": 1500,
+    "selection_wer": 0.3463159845382978,
+    "wer_b2b": 0.4226713532513181,
+    "wer_general": 0.2699606158252775
+   },
+   {
+    "step": 1750,
+    "selection_wer": 0.3409052225089462,
+    "wer_b2b": 0.4125659050966608,
+    "wer_general": 0.26924453992123165
+   },
+   {
+    "step": 2000,
+    "selection_wer": 0.4475817336461918,
+    "wer_b2b": 0.6309314586994728,
+    "wer_general": 0.26423200859291085
+   },
+   {
+    "step": 2250,
+    "selection_wer": 0.3653057606355834,
+    "wer_b2b": 0.4740773286467487,
+    "wer_general": 0.2565341926244182
+   },
+   {
+    "step": 2500,
+    "selection_wer": 0.3002219017289646,
+    "wer_b2b": 0.35500878734622143,
+    "wer_general": 0.24543501611170784
+   },
+   {
+    "step": 2750,
+    "selection_wer": 0.280336558821105,
+    "wer_b2b": 0.3132688927943761,
+    "wer_general": 0.24740422484783386
+   },
+   {
+    "step": 3000,
+    "selection_wer": 0.32479327870265673,
+    "wer_b2b": 0.4173989455184534,
+    "wer_general": 0.23218761188686002
+   },
+   {
+    "step": 3250,
+    "selection_wer": 0.28904210375298023,
+    "wer_b2b": 0.3396309314586995,
+    "wer_general": 0.23845327604726102
+   },
+   {
+    "step": 3500,
+    "selection_wer": 0.29856141420586363,
+    "wer_b2b": 0.36511423550087874,
+    "wer_general": 0.23200859291084855
+   },
+   {
+    "step": 3750,
+    "wer_b2b": 0.3545694200351494,
+    "wer_general": 0.23558897243107768,
+    "selection_wer": 0.2950791962331135
+   }
+  ]
+ },
+ "v7h/E_seed2026": {
+  "run": "E",
+  "seed": 2026,
+  "label": "combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "train_hours_audio": 13.607,
+  "val_hours_audio": 1.358,
+  "train_by_domain": {
+   "general": 10419,
+   "b2b": 4773
+  },
+  "best_step": 5000,
+  "total_steps": 6000,
+  "max_steps": 9495,
+  "early_stopped_at": 6000,
+  "training_hours": 8.44,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 49152000,
+  "total_params": 858030080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.92,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.617311072056239,
+    "wer_general": 0.424812030075188,
+    "selection_wer": 0.5210615510657135
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.5817223198594025,
+    "wer_general": 0.3594701038310061,
+    "selection_wer": 0.4705962118452043
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.5452548330404218,
+    "wer_general": 0.3182957393483709,
+    "selection_wer": 0.4317752861943963
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.45562390158172233,
+    "wer_general": 0.2973505191550304,
+    "selection_wer": 0.3764872103683764
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.37082601054481545,
+    "wer_general": 0.280343716433942,
+    "selection_wer": 0.32558486348937876
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.5285588752196837,
+    "wer_general": 0.2712137486573577,
+    "selection_wer": 0.3998863119385207
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.38400702987697716,
+    "wer_general": 0.2670963122090942,
+    "selection_wer": 0.3255516710430357
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.38620386643233745,
+    "wer_general": 0.25510204081632654,
+    "selection_wer": 0.320652953624332
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.4951669595782074,
+    "wer_general": 0.2531328320802005,
+    "selection_wer": 0.37414989582920394
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.3897188049209139,
+    "wer_general": 0.25080558539205156,
+    "selection_wer": 0.3202621951564827
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.46353251318101935,
+    "wer_general": 0.2531328320802005,
+    "selection_wer": 0.3583326726306099
+   },
+   {
+    "step": 3000,
+    "wer_b2b": 0.36203866432337434,
+    "wer_general": 0.24561403508771928,
+    "selection_wer": 0.3038263497055468
+   },
+   {
+    "step": 3250,
+    "wer_b2b": 0.3462214411247803,
+    "wer_general": 0.24400286430361617,
+    "selection_wer": 0.2951121527141982
+   },
+   {
+    "step": 3500,
+    "wer_b2b": 0.37082601054481545,
+    "wer_general": 0.24006444683136413,
+    "selection_wer": 0.30544522868808976
+   },
+   {
+    "step": 3750,
+    "wer_b2b": 0.37521968365553604,
+    "wer_general": 0.23433583959899748,
+    "selection_wer": 0.3047777616272668
+   },
+   {
+    "step": 4000,
+    "wer_b2b": 0.30052724077328646,
+    "wer_general": 0.23397780164697457,
+    "selection_wer": 0.26725252121013054
+   },
+   {
+    "step": 4250,
+    "wer_b2b": 0.31195079086115995,
+    "wer_general": 0.23236663086287146,
+    "selection_wer": 0.2721587108620157
+   },
+   {
+    "step": 4500,
+    "wer_b2b": 0.3150263620386643,
+    "wer_general": 0.23684210526315788,
+    "selection_wer": 0.2759342336509111
+   },
+   {
+    "step": 4750,
+    "wer_b2b": 0.3220562390158172,
+    "wer_general": 0.23039742212674544,
+    "selection_wer": 0.27622683057128133
+   },
+   {
+    "step": 5000,
+    "wer_b2b": 0.28339191564147626,
+    "wer_general": 0.22878625134264233,
+    "selection_wer": 0.2560890834920593
+   },
+   {
+    "step": 5250,
+    "wer_b2b": 0.30492091388400705,
+    "wer_general": 0.22359470103831006,
+    "selection_wer": 0.26425780746115857
+   },
+   {
+    "step": 5500,
+    "wer_b2b": 0.31370826010544817,
+    "wer_general": 0.22198353025420695,
+    "selection_wer": 0.26784589517982754
+   },
+   {
+    "step": 5750,
+    "wer_b2b": 0.3224956063268893,
+    "wer_general": 0.22717508055853922,
+    "selection_wer": 0.27483534344271426
+   },
+   {
+    "step": 6000,
+    "wer_b2b": 0.3141476274165202,
+    "wer_general": 0.22520587182241317,
+    "selection_wer": 0.2696767496194667
+   }
+  ]
+ },
+ "v7h/E_seed42": {
+  "run": "E",
+  "seed": 42,
+  "label": "combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "train_hours_audio": 13.607,
+  "val_hours_audio": 1.358,
+  "train_by_domain": {
+   "general": 10419,
+   "b2b": 4773
+  },
+  "best_step": 2000,
+  "total_steps": 3000,
+  "max_steps": 9495,
+  "early_stopped_at": 3000,
+  "training_hours": 4.21,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "openai/whisper-large-v3-turbo",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "fc1",
+   "fc2"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 49152000,
+  "total_params": 858030080,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.5.1+cu124",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 6.92,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5861159929701231,
+    "wer_general": 0.4253490870032223,
+    "selection_wer": 0.5057325399866727
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.4898945518453427,
+    "wer_general": 0.3501611170784103,
+    "selection_wer": 0.4200278344618765
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.43629173989455183,
+    "wer_general": 0.3123881131399928,
+    "selection_wer": 0.3743399265172723
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.47231985940246046,
+    "wer_general": 0.299140708915145,
+    "selection_wer": 0.3857302841588027
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.40597539543058,
+    "wer_general": 0.2807017543859649,
+    "selection_wer": 0.34333857490827246
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.4828646748681898,
+    "wer_general": 0.274078052273541,
+    "selection_wer": 0.3784713635708654
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.3945518453427065,
+    "wer_general": 0.2593984962406015,
+    "selection_wer": 0.326975170791654
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.36599297012302284,
+    "wer_general": 0.255281059792338,
+    "selection_wer": 0.3106370149576804
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.38488576449912126,
+    "wer_general": 0.2645900465449338,
+    "selection_wer": 0.3247379055220275
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.39103690685413006,
+    "wer_general": 0.24400286430361617,
+    "selection_wer": 0.3175198855788731
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.38137082601054484,
+    "wer_general": 0.24131757966344433,
+    "selection_wer": 0.3113442028369946
+   },
+   {
+    "step": 3000,
+    "wer_b2b": 0.47319859402460457,
+    "wer_general": 0.23791621911922664,
+    "selection_wer": 0.3555574065719156
+   }
+  ]
+ },
+ "v7h/Q_seed123": {
+  "run": "Q",
+  "seed": 123,
+  "label": "Qwen3-ASR-1.7B combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "train_hours_audio": 13.607,
+  "val_hours_audio": 1.358,
+  "train_by_domain": {
+   "general": 10419,
+   "b2b": 4773
+  },
+  "best_step": 4500,
+  "total_steps": 5500,
+  "max_steps": 9495,
+  "early_stopped_at": 5500,
+  "training_hours": 3.85,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "Qwen/Qwen3-ASR-1.7B",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "o_proj",
+   "fc1",
+   "fc2",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 89391104,
+  "total_params": 2127443584,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 10.73,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5659050966608085,
+    "wer_general": 0.4983888292158969,
+    "selection_wer": 0.5321469629383526
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.538664323374341,
+    "wer_general": 0.41729323308270677,
+    "selection_wer": 0.47797877822852386
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.4876977152899824,
+    "wer_general": 0.3626924453992123,
+    "selection_wer": 0.42519508034459735
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.38181019332161686,
+    "wer_general": 0.3338703902613677,
+    "selection_wer": 0.3578402917914923
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.36511423550087874,
+    "wer_general": 0.3259935553168636,
+    "selection_wer": 0.34555389540887116
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.34578207381370824,
+    "wer_general": 0.30701754385964913,
+    "selection_wer": 0.3263998088366787
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.3255711775043937,
+    "wer_general": 0.3084496956677408,
+    "selection_wer": 0.3170104365860672
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.28690685413005274,
+    "wer_general": 0.29699248120300753,
+    "selection_wer": 0.29194966766653013
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.28251318101933215,
+    "wer_general": 0.2864303616183315,
+    "selection_wer": 0.28447177131883183
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.3211775043936731,
+    "wer_general": 0.2814178302900107,
+    "selection_wer": 0.30129766734184193
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.2992091388400703,
+    "wer_general": 0.26763336913712854,
+    "selection_wer": 0.2834212539885994
+   },
+   {
+    "step": 3000,
+    "wer_b2b": 0.3246924428822496,
+    "wer_general": 0.2631578947368421,
+    "selection_wer": 0.29392516880954583
+   },
+   {
+    "step": 3250,
+    "wer_b2b": 0.28339191564147626,
+    "wer_general": 0.29341210168277837,
+    "selection_wer": 0.2884020086621273
+   },
+   {
+    "step": 3500,
+    "wer_b2b": 0.29173989455184535,
+    "wer_general": 0.2629788757608306,
+    "selection_wer": 0.27735938515633796
+   },
+   {
+    "step": 3750,
+    "wer_b2b": 0.3572056239015817,
+    "wer_general": 0.2561761546723953,
+    "selection_wer": 0.3066908892869885
+   },
+   {
+    "step": 4000,
+    "wer_b2b": 0.29701230228471004,
+    "wer_general": 0.24991049051199427,
+    "selection_wer": 0.27346139639835215
+   },
+   {
+    "step": 4250,
+    "wer_b2b": 0.273286467486819,
+    "wer_general": 0.25080558539205156,
+    "selection_wer": 0.2620460264394353
+   },
+   {
+    "step": 4500,
+    "wer_b2b": 0.2398945518453427,
+    "wer_general": 0.24078052273540995,
+    "selection_wer": 0.24033753729037632
+   },
+   {
+    "step": 4750,
+    "wer_b2b": 0.281195079086116,
+    "wer_general": 0.24686716791979949,
+    "selection_wer": 0.26403112350295777
+   },
+   {
+    "step": 5000,
+    "wer_b2b": 0.27855887521968364,
+    "wer_general": 0.24883637665592553,
+    "selection_wer": 0.2636976259378046
+   },
+   {
+    "step": 5250,
+    "wer_b2b": 0.26362038664323373,
+    "wer_general": 0.24185463659147868,
+    "selection_wer": 0.2527375116173562
+   },
+   {
+    "step": 5500,
+    "wer_b2b": 0.29701230228471004,
+    "wer_general": 0.24418188327962764,
+    "selection_wer": 0.2705970927821688
+   }
+  ]
+ },
+ "v7h/Q_seed2026": {
+  "run": "Q",
+  "seed": 2026,
+  "label": "Qwen3-ASR-1.7B combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "train_hours_audio": 13.607,
+  "val_hours_audio": 1.358,
+  "train_by_domain": {
+   "general": 10419,
+   "b2b": 4773
+  },
+  "best_step": 6250,
+  "total_steps": 7250,
+  "max_steps": 9495,
+  "early_stopped_at": 7250,
+  "training_hours": 4.95,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "Qwen/Qwen3-ASR-1.7B",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "o_proj",
+   "fc1",
+   "fc2",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 89391104,
+  "total_params": 2127443584,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 12.19,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5975395430579965,
+    "wer_general": 0.4897959183673469,
+    "selection_wer": 0.5436677307126717
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.47934973637961337,
+    "wer_general": 0.4045828857858933,
+    "selection_wer": 0.4419663110827533
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.45782073813708263,
+    "wer_general": 0.372359470103831,
+    "selection_wer": 0.4150901041204568
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.40114235500878737,
+    "wer_general": 0.34246330110991763,
+    "selection_wer": 0.3718028280593525
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.3954305799648506,
+    "wer_general": 0.32295023272466883,
+    "selection_wer": 0.35919040634475974
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.4099297012302285,
+    "wer_general": 0.3132832080200501,
+    "selection_wer": 0.3616064546251393
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.3383128295254833,
+    "wer_general": 0.29090583601861797,
+    "selection_wer": 0.3146093327720506
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.3110720562390158,
+    "wer_general": 0.28428213390619406,
+    "selection_wer": 0.2976770950726049
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.31282952548330406,
+    "wer_general": 0.2794486215538847,
+    "selection_wer": 0.29613907351859436
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.37302284710017575,
+    "wer_general": 0.2746151092015754,
+    "selection_wer": 0.32381897815087557
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.3532513181019332,
+    "wer_general": 0.2798066595059076,
+    "selection_wer": 0.31652898880392044
+   },
+   {
+    "step": 3000,
+    "wer_b2b": 0.3145869947275923,
+    "wer_general": 0.26763336913712854,
+    "selection_wer": 0.2911101819323604
+   },
+   {
+    "step": 3250,
+    "wer_b2b": 0.2627416520210896,
+    "wer_general": 0.2586824203365557,
+    "selection_wer": 0.26071203617882266
+   },
+   {
+    "step": 3500,
+    "wer_b2b": 0.2583479789103691,
+    "wer_general": 0.2588614393125671,
+    "selection_wer": 0.2586047091114681
+   },
+   {
+    "step": 3750,
+    "wer_b2b": 0.29657293497363796,
+    "wer_general": 0.25581811672037236,
+    "selection_wer": 0.27619552584700513
+   },
+   {
+    "step": 4000,
+    "wer_b2b": 0.2671353251318102,
+    "wer_general": 0.25492302184031507,
+    "selection_wer": 0.26102917348606264
+   },
+   {
+    "step": 4250,
+    "wer_b2b": 0.2552724077328647,
+    "wer_general": 0.24829931972789115,
+    "selection_wer": 0.2517858637303779
+   },
+   {
+    "step": 4500,
+    "wer_b2b": 0.28163444639718804,
+    "wer_general": 0.24507697815968493,
+    "selection_wer": 0.26335571227843646
+   },
+   {
+    "step": 4750,
+    "wer_b2b": 0.2671353251318102,
+    "wer_general": 0.24310776942355888,
+    "selection_wer": 0.25512154727768455
+   },
+   {
+    "step": 5000,
+    "wer_b2b": 0.26757469244288223,
+    "wer_general": 0.24364482635159326,
+    "selection_wer": 0.25560975939723773
+   },
+   {
+    "step": 5250,
+    "wer_b2b": 0.2557117750439367,
+    "wer_general": 0.24525599713569637,
+    "selection_wer": 0.25048388608981653
+   },
+   {
+    "step": 5500,
+    "wer_b2b": 0.2789982425307557,
+    "wer_general": 0.24400286430361617,
+    "selection_wer": 0.2615005534171859
+   },
+   {
+    "step": 5750,
+    "wer_b2b": 0.28734622144112476,
+    "wer_general": 0.23200859291084855,
+    "selection_wer": 0.25967740717598664
+   },
+   {
+    "step": 6000,
+    "wer_b2b": 0.2618629173989455,
+    "wer_general": 0.24060150375939848,
+    "selection_wer": 0.251232210579172
+   },
+   {
+    "step": 6250,
+    "wer_b2b": 0.2517574692442882,
+    "wer_general": 0.23702112423916935,
+    "selection_wer": 0.24438929674172877
+   },
+   {
+    "step": 6500,
+    "wer_b2b": 0.2601054481546573,
+    "wer_general": 0.23809523809523808,
+    "selection_wer": 0.2491003431249477
+   },
+   {
+    "step": 6750,
+    "wer_b2b": 0.2530755711775044,
+    "wer_general": 0.23809523809523808,
+    "selection_wer": 0.24558540463637124
+   },
+   {
+    "step": 7000,
+    "wer_b2b": 0.2513181019332162,
+    "wer_general": 0.23773720014321517,
+    "selection_wer": 0.24452765103821567
+   },
+   {
+    "step": 7250,
+    "wer_b2b": 0.2570298769771529,
+    "wer_general": 0.24095954171142142,
+    "selection_wer": 0.24899470934428716
+   }
+  ]
+ },
+ "v7h/Q_seed42": {
+  "run": "Q",
+  "seed": 42,
+  "label": "Qwen3-ASR-1.7B combined, r=64",
+  "domains": [
+   "general",
+   "b2b"
+  ],
+  "rank": 64,
+  "alpha": 128,
+  "train_clips": 15192,
+  "val_clips": {
+   "general": 1273,
+   "b2b": 429
+  },
+  "train_hours_audio": 13.607,
+  "val_hours_audio": 1.358,
+  "train_by_domain": {
+   "general": 10419,
+   "b2b": 4773
+  },
+  "best_step": 2750,
+  "total_steps": 3750,
+  "max_steps": 9495,
+  "early_stopped_at": 3750,
+  "training_hours": 2.67,
+  "training_config": {
+   "batch_size": 8,
+   "eval_batch_size": 8,
+   "gradient_accumulation": 1,
+   "learning_rate": 3e-05,
+   "lr_scheduler": "cosine",
+   "num_train_epochs": 5,
+   "warmup_steps": 200,
+   "logging_steps": 50,
+   "eval_steps": 250,
+   "save_total_limit": 3,
+   "num_workers": 4,
+   "eval_num_workers": 0,
+   "early_stopping_patience": 4,
+   "gradient_checkpointing": true
+  },
+  "base_model": "Qwen/Qwen3-ASR-1.7B",
+  "lora_targets": [
+   "q_proj",
+   "v_proj",
+   "out_proj",
+   "o_proj",
+   "fc1",
+   "fc2",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "lora_dropout": 0.05,
+  "trainable_params_exact": 89391104,
+  "total_params": 2127443584,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1",
+  "python": "3.10.14",
+  "peak_gpu_memory_gb": 12.97,
+  "split_sha256": "4bc699903f71b86b920511ff41daab701ed23d6a98fc172f75126bd43051269f",
+  "validation_history": [
+   {
+    "step": 250,
+    "wer_b2b": 0.5632688927943761,
+    "wer_general": 0.48943788041532404,
+    "selection_wer": 0.5263533866048501
+   },
+   {
+    "step": 500,
+    "wer_b2b": 0.48637961335676627,
+    "wer_general": 0.4020766201217329,
+    "selection_wer": 0.44422811673924956
+   },
+   {
+    "step": 750,
+    "wer_b2b": 0.4881370826010545,
+    "wer_general": 0.37003222341568204,
+    "selection_wer": 0.4290846530083683
+   },
+   {
+    "step": 1000,
+    "wer_b2b": 0.4248681898066784,
+    "wer_general": 0.34371643394199786,
+    "selection_wer": 0.3842923118743381
+   },
+   {
+    "step": 1250,
+    "wer_b2b": 0.4182776801405975,
+    "wer_general": 0.3213390619405657,
+    "selection_wer": 0.3698083710405816
+   },
+   {
+    "step": 1500,
+    "wer_b2b": 0.36203866432337434,
+    "wer_general": 0.3079126387397064,
+    "selection_wer": 0.3349756515315404
+   },
+   {
+    "step": 1750,
+    "wer_b2b": 0.359402460456942,
+    "wer_general": 0.3025420694593627,
+    "selection_wer": 0.33097226495815235
+   },
+   {
+    "step": 2000,
+    "wer_b2b": 0.3523725834797891,
+    "wer_general": 0.29018976011457215,
+    "selection_wer": 0.32128117179718063
+   },
+   {
+    "step": 2250,
+    "wer_b2b": 0.29349736379613356,
+    "wer_general": 0.2799856784819191,
+    "selection_wer": 0.2867415211390263
+   },
+   {
+    "step": 2500,
+    "wer_b2b": 0.3409490333919156,
+    "wer_general": 0.27855352667382743,
+    "selection_wer": 0.30975128003287156
+   },
+   {
+    "step": 2750,
+    "wer_b2b": 0.28558875219683655,
+    "wer_general": 0.2755102040816326,
+    "selection_wer": 0.2805494781392346
+   },
+   {
+    "step": 3000,
+    "wer_b2b": 0.3339191564147627,
+    "wer_general": 0.26083064804869316,
+    "selection_wer": 0.2973749022317279
+   },
+   {
+    "step": 3250,
+    "wer_b2b": 0.31195079086115995,
+    "wer_general": 0.25760830648048694,
+    "selection_wer": 0.28477954867082345
+   },
+   {
+    "step": 3500,
+    "wer_b2b": 0.3246924428822496,
+    "wer_general": 0.2520587182241318,
+    "selection_wer": 0.2883755805531907
+   },
+   {
+    "step": 3750,
+    "wer_b2b": 0.3233743409490334,
+    "wer_general": 0.24113856068743286,
+    "selection_wer": 0.28225645081823314
+   }
+  ]
+ }
+}

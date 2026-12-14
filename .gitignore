@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.venv-qwen/
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# secrets
+.env
+.env.*
+gemini_keys.txt
+
+# audio, corpora, models and predictions stay local
+*.wav
+*.mp3
+*.webm
+data/raw/
+data/processed/
+data/manifests/
+data/harmonize/ours/
+data/harmonize/doda/*
+!data/harmonize/doda/review_words.csv
+!data/harmonize/doda/word_list.csv
+*.backup.csv
+pipeline/data/
+pipeline/models/
+pipeline/results/
+pipeline/.cache/

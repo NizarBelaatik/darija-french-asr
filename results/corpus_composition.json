@@ -1,0 +1,118 @@
+{
+ "source": {
+  "calls": {
+   "test": {
+    "clips": 82,
+    "hours": 0.05,
+    "groups": 1
+   },
+   "train": {
+    "clips": 211,
+    "hours": 0.13,
+    "groups": 1
+   },
+   "val": {
+    "clips": 1,
+    "hours": 0.0,
+    "groups": 1
+   }
+  },
+  "doda": {
+   "test": {
+    "clips": 1273,
+    "hours": 0.95,
+    "groups": 1154
+   },
+   "train": {
+    "clips": 10175,
+    "hours": 7.54,
+    "groups": 9373
+   },
+   "val": {
+    "clips": 1273,
+    "hours": 0.95,
+    "groups": 1180
+   }
+  },
+  "elicited": {
+   "test": {
+    "clips": 220,
+    "hours": 0.23,
+    "groups": 1
+   },
+   "train": {
+    "clips": 1323,
+    "hours": 1.39,
+    "groups": 1
+   },
+   "val": {
+    "clips": 426,
+    "hours": 0.4,
+    "groups": 1
+   }
+  },
+  "podcasts": {
+   "test": {
+    "clips": 46,
+    "hours": 0.05
+   },
+   "train": {
+    "clips": 244,
+    "hours": 0.19
+   }
+  },
+  "recordings": {
+   "test": {
+    "clips": 26,
+    "hours": 0.07,
+    "groups": 1
+   },
+   "train": {
+    "clips": 3239,
+    "hours": 4.35,
+    "groups": 1
+   },
+   "val": {
+    "clips": 2,
+    "hours": 0.01,
+    "groups": 1
+   }
+  }
+ },
+ "domain": {
+  "b2b": {
+   "test": {
+    "clips": 328,
+    "hours": 0.36,
+    "groups": 3
+   },
+   "train": {
+    "clips": 4773,
+    "hours": 5.87,
+    "groups": 3
+   },
+   "val": {
+    "clips": 429,
+    "hours": 0.41,
+    "groups": 3
+   }
+  },
+  "general": {
+   "test": {
+    "clips": 1319,
+    "hours": 1.01,
+    "groups": 1155
+   },
+   "train": {
+    "clips": 10419,
+    "hours": 7.74,
+    "groups": 9374
+   },
+   "val": {
+    "clips": 1273,
+    "hours": 0.95,
+    "groups": 1180
+   }
+  }
+ }
+}

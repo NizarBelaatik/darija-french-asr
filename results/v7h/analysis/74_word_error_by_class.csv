@@ -1,0 +1,12 @@
+system,in general training,only in business training,unseen in all training
+A_seed42,42.8,55.3,53.6
+B_seed42,23.5,22.6,44.9
+E_seed42,22.2,24.1,46.4
+E_seed123,21.8,24.2,44.9
+E_seed2026,21.4,23.0,46.8
+MoulSot-v0.3,24.0,40.8,46.8
+Qwen3-ASR-1.7B,71.3,85.1,82.3
+whisper-large-v3-turbo,67.5,74.9,73.2
+Q_seed123,21.7,25.1,46.8
+Q_seed2026,22.5,23.5,47.9
+Q_seed42,23.1,25.6,48.3

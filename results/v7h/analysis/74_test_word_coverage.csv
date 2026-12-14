@@ -1,0 +1,4 @@
+word_class,tokens,share_pct
+in general training,1654,62.7227910504361
+only in business training,718,27.227910504361017
+unseen in all training,265,10.049298445202883

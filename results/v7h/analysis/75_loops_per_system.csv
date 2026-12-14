@@ -1,0 +1,12 @@
+system,clips,b2b,extra_words,test_reference_words
+A_seed42,9,4,973,8724
+B_seed42,0,0,0,8724
+E_seed42,1,1,49,8724
+E_seed123,3,3,299,8724
+E_seed2026,3,2,316,8724
+MoulSot-v0.3,0,0,0,8724
+Qwen3-ASR-1.7B,0,0,0,8724
+whisper-large-v3-turbo,35,11,1269,8724
+Q_seed123,0,0,0,8724
+Q_seed2026,0,0,0,8724
+Q_seed42,0,0,0,8724

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or the harmonised transcripts, please cite the article."
+title: "Darija–French speech recognition: harmonisation, training and evaluation code"
+type: software
+authors:
+  - family-names: Belaatik
+    given-names: Nizar
+license: MIT
+year: 2026
+preferred-citation:
+  type: article
+  title: "Domain-Adaptive and Latency-Aware Speech Recognition for Moroccan Darija–French Code-Switching"
+  authors:
+    - family-names: Belaatik
+      given-names: Nizar
+    - family-names: Ouahabi
+      given-names: Sara
+    - family-names: Elazzaby
+      given-names: Fouzia
+  year: 2026
+  notes: "Manuscript in preparation for submission."

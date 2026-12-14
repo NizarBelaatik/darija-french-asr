@@ -1,0 +1,295 @@
+# Article numbers (one seed per statistic)
+
+- A_seed42 vs MoulSot-v0.3|v7h/test|b2b: +43.12 [+25.74, +66.25] p=0.0002 p_group=0.0002
+- B_seed42 vs MoulSot-v0.3|v7h/test|b2b: -4.74 [-7.83, -1.64] p=0.0026 p_group=0.0002
+- E_seed42 vs MoulSot-v0.3|v7h/test|b2b: -3.00 [-7.18, +1.99] p=0.2134 p_group=0.0002
+- E_seed123 vs MoulSot-v0.3|v7h/test|b2b: +5.95 [-5.26, +21.29] p=0.4056 p_group=0.2882
+- E_seed2026 vs MoulSot-v0.3|v7h/test|b2b: +0.99 [-7.95, +14.31] p=0.9616 p_group=0.589
+- Q_seed42 vs MoulSot-v0.3|v7h/test|b2b: -3.91 [-7.16, -0.76] p=0.0134 p_group=0.0002
+- Q_seed123 vs MoulSot-v0.3|v7h/test|b2b: -5.76 [-8.78, -2.75] p=0.0002 p_group=0.0002
+- Q_seed2026 vs MoulSot-v0.3|v7h/test|b2b: -5.20 [-8.36, -1.95] p=0.001 p_group=0.0002
+- E_seed42 vs B_seed42|v7h/test|b2b: +1.74 [-1.62, +6.41] p=0.4434 p_group=0.2922
+- Q_seed42 vs E_seed42|v7h/test|b2b: -0.91 [-5.93, +2.89] p=0.759 p_group=0.7358
+- E_seed42 vs A_seed42|v7h/test|b2b: -46.11 [-69.60, -27.75] p=0.0002 p_group=0.0002
+- E_seed123 vs B_seed42|v7h/test|b2b: +10.69 [-0.11, +25.36] p=0.0546 p_group=0.0002
+- Q_seed123 vs E_seed123|v7h/test|b2b: -11.72 [-27.21, -0.75] p=0.0286 p_group=0.0702
+- E_seed123 vs A_seed42|v7h/test|b2b: -37.16 [-62.54, -13.18] p=0.0022 p_group=0.0002
+- E_seed2026 vs B_seed42|v7h/test|b2b: +5.73 [-2.65, +18.59] p=0.287 p_group=0.076
+- Q_seed2026 vs E_seed2026|v7h/test|b2b: -6.18 [-18.32, +2.05] p=0.2328 p_group=0.0714
+- E_seed2026 vs A_seed42|v7h/test|b2b: -42.13 [-66.83, -19.99] p=0.0002 p_group=0.0002
+- Q_seed42 vs Qwen3-ASR-1.7B|v7h/test|b2b: -47.71 [-51.31, -44.04] p=0.0002 p_group=0.0002
+- B25_seed42 vs B_seed42|v7h/test|b2b: +4.47 [+2.43, +6.56] p=0.0002 p_group=0.0002
+- B25_seed42 vs MoulSot-v0.3|v7h/test|b2b: -0.27 [-3.14, +2.66] p=0.8796 p_group=0.5904
+- B50_seed42 vs B_seed42|v7h/test|b2b: +2.28 [+0.15, +4.36] p=0.0372 p_group=0.0726
+- B50_seed42 vs MoulSot-v0.3|v7h/test|b2b: -2.46 [-5.61, +0.67] p=0.1224 p_group=0.2894
+- B25_seed123 vs B_seed123|v7h/test|b2b: +5.99 [+3.94, +8.18] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed42|v7h/test|b2b: +5.50 [+3.49, +7.55] p=0.0002 p_group=0.0002
+- B25_seed123 vs MoulSot-v0.3|v7h/test|b2b: +0.76 [-2.41, +4.06] p=0.6326 p_group=0.5122
+- B50_seed123 vs B_seed123|v7h/test|b2b: +3.41 [+1.66, +5.17] p=0.0002 p_group=0.0002
+- B50_seed123 vs B_seed42|v7h/test|b2b: +2.92 [+1.13, +4.73] p=0.0024 p_group=0.0002
+- B50_seed123 vs MoulSot-v0.3|v7h/test|b2b: -1.82 [-4.72, +1.06] p=0.2238 p_group=0.3022
+- B_seed123 vs MoulSot-v0.3|v7h/test|b2b: -5.23 [-8.12, -2.26] p=0.0004 p_group=0.0002
+- B25_seed2026 vs B_seed2026|v7h/test|b2b: +4.70 [-0.43, +8.37] p=0.069 p_group=0.3014
+- B25_seed2026 vs B_seed42|v7h/test|b2b: +6.26 [+4.03, +8.61] p=0.0002 p_group=0.0002
+- B25_seed2026 vs MoulSot-v0.3|v7h/test|b2b: +1.52 [-1.62, +4.67] p=0.3364 p_group=0.5224
+- B50_seed2026 vs B_seed2026|v7h/test|b2b: +0.64 [-4.18, +3.91] p=0.6846 p_group=0.7334
+- B50_seed2026 vs B_seed42|v7h/test|b2b: +2.20 [+0.20, +4.16] p=0.0326 p_group=0.0002
+- B50_seed2026 vs MoulSot-v0.3|v7h/test|b2b: -2.54 [-5.48, +0.41] p=0.0946 p_group=0.0652
+- B_seed2026 vs MoulSot-v0.3|v7h/test|b2b: -3.19 [-7.57, +2.65] p=0.2424 p_group=0.293
+- A_seed42 vs MoulSot-v0.3|v7h/test|general: +7.82 [-1.94, +19.79] p=0.1328 p_group=0.7204
+- B_seed42 vs MoulSot-v0.3|v7h/test|general: +21.75 [+19.95, +23.67] p=0.0002 p_group=0.0002
+- E_seed42 vs MoulSot-v0.3|v7h/test|general: -2.27 [-4.31, -0.10] p=0.0436 p_group=0.2494
+- E_seed123 vs MoulSot-v0.3|v7h/test|general: -4.91 [-6.51, -3.33] p=0.0002 p_group=0.0002
+- E_seed2026 vs MoulSot-v0.3|v7h/test|general: -3.02 [-7.31, +3.46] p=0.2918 p_group=0.4646
+- Q_seed42 vs MoulSot-v0.3|v7h/test|general: -1.61 [-3.18, -0.05] p=0.0442 p_group=0.172
+- Q_seed123 vs MoulSot-v0.3|v7h/test|general: -3.61 [-5.19, -2.03] p=0.0002 p_group=0.0006
+- Q_seed2026 vs MoulSot-v0.3|v7h/test|general: -4.21 [-5.77, -2.59] p=0.0002 p_group=0.0008
+- E_seed42 vs B_seed42|v7h/test|general: -24.02 [-26.38, -21.58] p=0.0002 p_group=0.0002
+- Q_seed42 vs E_seed42|v7h/test|general: +0.66 [-1.30, +2.44] p=0.4858 p_group=0.5354
+- E_seed42 vs A_seed42|v7h/test|general: -10.09 [-21.55, -0.83] p=0.0274 p_group=0.3658
+- E_seed123 vs B_seed42|v7h/test|general: -26.66 [-28.53, -24.85] p=0.0002 p_group=0.0002
+- Q_seed123 vs E_seed123|v7h/test|general: +1.30 [-0.20, +2.72] p=0.0854 p_group=0.058
+- E_seed123 vs A_seed42|v7h/test|general: -12.73 [-24.12, -3.55] p=0.0004 p_group=0.1176
+- E_seed2026 vs B_seed42|v7h/test|general: -24.77 [-29.31, -17.93] p=0.0002 p_group=0.0002
+- Q_seed2026 vs E_seed2026|v7h/test|general: -1.18 [-7.17, +2.53] p=0.749 p_group=0.7642
+- E_seed2026 vs A_seed42|v7h/test|general: -10.84 [-20.02, -3.54] p=0.0002 p_group=0.0042
+- Q_seed42 vs Qwen3-ASR-1.7B|v7h/test|general: -44.85 [-46.91, -42.82] p=0.0002 p_group=0.0002
+- B25_seed42 vs B_seed42|v7h/test|general: +4.27 [+2.56, +6.08] p=0.0002 p_group=0.0002
+- B25_seed42 vs MoulSot-v0.3|v7h/test|general: +26.02 [+24.16, +27.96] p=0.0002 p_group=0.0002
+- B50_seed42 vs B_seed42|v7h/test|general: +1.10 [-0.31, +2.49] p=0.1298 p_group=0.1206
+- B50_seed42 vs MoulSot-v0.3|v7h/test|general: +22.85 [+21.07, +24.66] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed123|v7h/test|general: +6.06 [+4.34, +7.81] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed42|v7h/test|general: +4.55 [+2.81, +6.29] p=0.0002 p_group=0.0002
+- B25_seed123 vs MoulSot-v0.3|v7h/test|general: +26.30 [+24.45, +28.19] p=0.0002 p_group=0.0002
+- B50_seed123 vs B_seed123|v7h/test|general: +2.40 [+0.77, +4.05] p=0.0032 p_group=0.006
+- B50_seed123 vs B_seed42|v7h/test|general: +0.89 [-0.72, +2.58] p=0.2914 p_group=0.285
+- B50_seed123 vs MoulSot-v0.3|v7h/test|general: +22.64 [+20.79, +24.55] p=0.0002 p_group=0.0002
+- B_seed123 vs MoulSot-v0.3|v7h/test|general: +20.24 [+18.48, +22.01] p=0.0002 p_group=0.0002
+- B25_seed2026 vs B_seed2026|v7h/test|general: +1.43 [-5.87, +5.75] p=0.5708 p_group=0.472
+- B25_seed2026 vs B_seed42|v7h/test|general: +4.71 [+3.02, +6.48] p=0.0002 p_group=0.0002
+- B25_seed2026 vs MoulSot-v0.3|v7h/test|general: +26.47 [+24.61, +28.37] p=0.0002 p_group=0.0002
+- B50_seed2026 vs B_seed2026|v7h/test|general: -2.10 [-9.09, +1.98] p=0.6808 p_group=0.6126
+- B50_seed2026 vs B_seed42|v7h/test|general: +1.18 [-0.16, +2.47] p=0.0906 p_group=0.0754
+- B50_seed2026 vs MoulSot-v0.3|v7h/test|general: +22.93 [+21.22, +24.70] p=0.0002 p_group=0.0002
+- B_seed2026 vs MoulSot-v0.3|v7h/test|general: +25.04 [+20.59, +32.45] p=0.0002 p_group=0.0002
+- A_seed42 vs MoulSot-v0.3|v7h/test|all: +18.49 [+9.50, +28.71] p=0.0002 p_group=0.0748
+- B_seed42 vs MoulSot-v0.3|v7h/test|all: +13.74 [+11.97, +15.57] p=0.0002 p_group=0.0002
+- E_seed42 vs MoulSot-v0.3|v7h/test|all: -2.49 [-4.46, -0.34] p=0.0236 p_group=0.1186
+- E_seed123 vs MoulSot-v0.3|v7h/test|all: -1.63 [-5.20, +3.18] p=0.4332 p_group=0.3828
+- E_seed2026 vs MoulSot-v0.3|v7h/test|all: -1.81 [-6.30, +4.13] p=0.4678 p_group=0.4774
+- Q_seed42 vs MoulSot-v0.3|v7h/test|all: -2.30 [-3.76, -0.88] p=0.0014 p_group=0.0412
+- Q_seed123 vs MoulSot-v0.3|v7h/test|all: -4.26 [-5.68, -2.82] p=0.0002 p_group=0.0002
+- Q_seed2026 vs MoulSot-v0.3|v7h/test|all: -4.50 [-6.00, -3.03] p=0.0002 p_group=0.0002
+- E_seed42 vs B_seed42|v7h/test|all: -16.23 [-18.33, -13.95] p=0.0002 p_group=0.0002
+- Q_seed42 vs E_seed42|v7h/test|all: +0.18 [-1.80, +1.93] p=0.8066 p_group=0.8658
+- E_seed42 vs A_seed42|v7h/test|all: -20.98 [-31.42, -12.01] p=0.0002 p_group=0.0162
+- E_seed123 vs B_seed42|v7h/test|all: -15.37 [-19.11, -10.38] p=0.0002 p_group=0.0002
+- Q_seed123 vs E_seed123|v7h/test|all: -2.64 [-7.39, +0.90] p=0.2022 p_group=0.3238
+- E_seed123 vs A_seed42|v7h/test|all: -20.12 [-31.06, -10.34] p=0.0002 p_group=0.0088
+- E_seed2026 vs B_seed42|v7h/test|all: -15.55 [-20.16, -9.73] p=0.0002 p_group=0.0002
+- Q_seed2026 vs E_seed2026|v7h/test|all: -2.69 [-8.01, +1.29] p=0.2432 p_group=0.2792
+- E_seed2026 vs A_seed42|v7h/test|all: -20.30 [-30.30, -11.66] p=0.0002 p_group=0.0004
+- Q_seed42 vs Qwen3-ASR-1.7B|v7h/test|all: -45.71 [-47.51, -43.91] p=0.0002 p_group=0.0002
+- B25_seed42 vs B_seed42|v7h/test|all: +4.33 [+2.97, +5.74] p=0.0002 p_group=0.0002
+- B25_seed42 vs MoulSot-v0.3|v7h/test|all: +18.08 [+16.22, +19.89] p=0.0002 p_group=0.0002
+- B50_seed42 vs B_seed42|v7h/test|all: +1.46 [+0.28, +2.64] p=0.0164 p_group=0.0438
+- B50_seed42 vs MoulSot-v0.3|v7h/test|all: +15.20 [+13.47, +16.97] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed123|v7h/test|all: +6.04 [+4.70, +7.48] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed42|v7h/test|all: +4.84 [+3.49, +6.18] p=0.0002 p_group=0.0002
+- B25_seed123 vs MoulSot-v0.3|v7h/test|all: +18.58 [+16.75, +20.45] p=0.0002 p_group=0.0002
+- B50_seed123 vs B_seed123|v7h/test|all: +2.71 [+1.46, +3.98] p=0.0002 p_group=0.0004
+- B50_seed123 vs B_seed42|v7h/test|all: +1.50 [+0.25, +2.82] p=0.0176 p_group=0.0438
+- B50_seed123 vs MoulSot-v0.3|v7h/test|all: +15.25 [+13.47, +17.01] p=0.0002 p_group=0.0002
+- B_seed123 vs MoulSot-v0.3|v7h/test|all: +12.54 [+10.78, +14.32] p=0.0002 p_group=0.0002
+- B25_seed2026 vs B_seed2026|v7h/test|all: +2.42 [-2.72, +5.87] p=0.2966 p_group=0.2282
+- B25_seed2026 vs B_seed42|v7h/test|all: +5.18 [+3.84, +6.58] p=0.0002 p_group=0.0002
+- B25_seed2026 vs MoulSot-v0.3|v7h/test|all: +18.92 [+17.13, +20.76] p=0.0002 p_group=0.0002
+- B50_seed2026 vs B_seed2026|v7h/test|all: -1.27 [-6.44, +2.01] p=0.6902 p_group=0.6294
+- B50_seed2026 vs B_seed42|v7h/test|all: +1.49 [+0.39, +2.59] p=0.0086 p_group=0.009
+- B50_seed2026 vs MoulSot-v0.3|v7h/test|all: +15.23 [+13.53, +16.93] p=0.0002 p_group=0.0002
+- B_seed2026 vs MoulSot-v0.3|v7h/test|all: +16.51 [+12.77, +22.08] p=0.0002 p_group=0.0002
+- A_seed42 vs MoulSot-v0.3|v7h/test_guard|b2b: +26.81 [+20.84, +32.68] p=0.0002 p_group=0.0002
+- B_seed42 vs MoulSot-v0.3|v7h/test_guard|b2b: -4.74 [-7.83, -1.64] p=0.0026 p_group=0.0002
+- E_seed42 vs MoulSot-v0.3|v7h/test_guard|b2b: -4.85 [-8.09, -1.78] p=0.0026 p_group=0.0002
+- E_seed123 vs MoulSot-v0.3|v7h/test_guard|b2b: -4.93 [-7.92, -2.05] p=0.0014 p_group=0.0002
+- E_seed2026 vs MoulSot-v0.3|v7h/test_guard|b2b: -6.52 [-9.42, -3.62] p=0.0002 p_group=0.0002
+- Q_seed42 vs MoulSot-v0.3|v7h/test_guard|b2b: -3.91 [-7.16, -0.76] p=0.0134 p_group=0.0002
+- Q_seed123 vs MoulSot-v0.3|v7h/test_guard|b2b: -5.76 [-8.78, -2.75] p=0.0002 p_group=0.0002
+- Q_seed2026 vs MoulSot-v0.3|v7h/test_guard|b2b: -5.20 [-8.36, -1.95] p=0.001 p_group=0.0002
+- E_seed42 vs B_seed42|v7h/test_guard|b2b: -0.11 [-2.07, +1.83] p=0.9232 p_group=0.7248
+- Q_seed42 vs E_seed42|v7h/test_guard|b2b: +0.95 [-1.57, +3.52] p=0.4622 p_group=0.5752
+- E_seed42 vs A_seed42|v7h/test_guard|b2b: -31.66 [-38.15, -25.28] p=0.0002 p_group=0.0002
+- E_seed123 vs B_seed42|v7h/test_guard|b2b: -0.19 [-2.25, +1.76] p=0.8552 p_group=0.7354
+- Q_seed123 vs E_seed123|v7h/test_guard|b2b: -0.83 [-3.10, +1.42] p=0.4884 p_group=0.5086
+- E_seed123 vs A_seed42|v7h/test_guard|b2b: -31.74 [-37.91, -25.39] p=0.0002 p_group=0.0002
+- E_seed2026 vs B_seed42|v7h/test_guard|b2b: -1.78 [-3.90, +0.33] p=0.1058 p_group=0.0002
+- Q_seed2026 vs E_seed2026|v7h/test_guard|b2b: +1.33 [-1.16, +3.90] p=0.3078 p_group=0.0714
+- E_seed2026 vs A_seed42|v7h/test_guard|b2b: -33.33 [-39.63, -27.13] p=0.0002 p_group=0.0002
+- Q_seed42 vs Qwen3-ASR-1.7B|v7h/test_guard|b2b: -47.71 [-51.31, -44.04] p=0.0002 p_group=0.0002
+- B25_seed42 vs B_seed42|v7h/test_guard|b2b: +4.47 [+2.43, +6.56] p=0.0002 p_group=0.0002
+- B25_seed42 vs MoulSot-v0.3|v7h/test_guard|b2b: -0.27 [-3.14, +2.66] p=0.8796 p_group=0.5904
+- B50_seed42 vs B_seed42|v7h/test_guard|b2b: +2.28 [+0.15, +4.36] p=0.0372 p_group=0.0726
+- B50_seed42 vs MoulSot-v0.3|v7h/test_guard|b2b: -2.46 [-5.61, +0.67] p=0.1224 p_group=0.2894
+- B25_seed123 vs B_seed123|v7h/test_guard|b2b: +5.99 [+3.94, +8.18] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed42|v7h/test_guard|b2b: +5.50 [+3.49, +7.55] p=0.0002 p_group=0.0002
+- B25_seed123 vs MoulSot-v0.3|v7h/test_guard|b2b: +0.76 [-2.41, +4.06] p=0.6326 p_group=0.5122
+- B50_seed123 vs B_seed123|v7h/test_guard|b2b: +3.41 [+1.66, +5.17] p=0.0002 p_group=0.0002
+- B50_seed123 vs B_seed42|v7h/test_guard|b2b: +2.92 [+1.13, +4.73] p=0.0024 p_group=0.0002
+- B50_seed123 vs MoulSot-v0.3|v7h/test_guard|b2b: -1.82 [-4.72, +1.06] p=0.2238 p_group=0.3022
+- B_seed123 vs MoulSot-v0.3|v7h/test_guard|b2b: -5.23 [-8.12, -2.26] p=0.0004 p_group=0.0002
+- B25_seed2026 vs B_seed2026|v7h/test_guard|b2b: +6.83 [+4.76, +8.89] p=0.0002 p_group=0.0002
+- B25_seed2026 vs B_seed42|v7h/test_guard|b2b: +6.26 [+4.03, +8.61] p=0.0002 p_group=0.0002
+- B25_seed2026 vs MoulSot-v0.3|v7h/test_guard|b2b: +1.52 [-1.62, +4.67] p=0.3364 p_group=0.5224
+- B50_seed2026 vs B_seed2026|v7h/test_guard|b2b: +2.77 [+1.11, +4.48] p=0.0008 p_group=0.0002
+- B50_seed2026 vs B_seed42|v7h/test_guard|b2b: +2.20 [+0.20, +4.16] p=0.0326 p_group=0.0002
+- B50_seed2026 vs MoulSot-v0.3|v7h/test_guard|b2b: -2.54 [-5.48, +0.41] p=0.0946 p_group=0.0652
+- B_seed2026 vs MoulSot-v0.3|v7h/test_guard|b2b: -5.31 [-8.27, -2.34] p=0.0006 p_group=0.0706
+- A_seed42 vs MoulSot-v0.3|v7h/test_guard|general: -0.66 [-4.49, +3.93] p=0.7302 p_group=0.6746
+- B_seed42 vs MoulSot-v0.3|v7h/test_guard|general: +21.75 [+19.95, +23.67] p=0.0002 p_group=0.0002
+- E_seed42 vs MoulSot-v0.3|v7h/test_guard|general: -2.27 [-4.31, -0.10] p=0.0436 p_group=0.2494
+- E_seed123 vs MoulSot-v0.3|v7h/test_guard|general: -4.91 [-6.51, -3.33] p=0.0002 p_group=0.0002
+- E_seed2026 vs MoulSot-v0.3|v7h/test_guard|general: -4.67 [-7.31, -1.46] p=0.0076 p_group=0.0744
+- Q_seed42 vs MoulSot-v0.3|v7h/test_guard|general: -1.61 [-3.18, -0.05] p=0.0442 p_group=0.172
+- Q_seed123 vs MoulSot-v0.3|v7h/test_guard|general: -3.61 [-5.19, -2.03] p=0.0002 p_group=0.0006
+- Q_seed2026 vs MoulSot-v0.3|v7h/test_guard|general: -4.21 [-5.77, -2.59] p=0.0002 p_group=0.0008
+- E_seed42 vs B_seed42|v7h/test_guard|general: -24.02 [-26.38, -21.58] p=0.0002 p_group=0.0002
+- Q_seed42 vs E_seed42|v7h/test_guard|general: +0.66 [-1.30, +2.44] p=0.4858 p_group=0.5354
+- E_seed42 vs A_seed42|v7h/test_guard|general: -1.61 [-5.53, +1.65] p=0.3968 p_group=0.7306
+- E_seed123 vs B_seed42|v7h/test_guard|general: -26.66 [-28.53, -24.85] p=0.0002 p_group=0.0002
+- Q_seed123 vs E_seed123|v7h/test_guard|general: +1.30 [-0.20, +2.72] p=0.0854 p_group=0.058
+- E_seed123 vs A_seed42|v7h/test_guard|general: -4.25 [-8.26, -0.94] p=0.0058 p_group=0.5742
+- E_seed2026 vs B_seed42|v7h/test_guard|general: -26.42 [-29.35, -22.97] p=0.0002 p_group=0.0002
+- Q_seed2026 vs E_seed2026|v7h/test_guard|general: +0.46 [-2.15, +2.56] p=0.6442 p_group=0.6778
+- E_seed2026 vs A_seed42|v7h/test_guard|general: -4.01 [-6.27, -1.91] p=0.0002 p_group=0.0186
+- Q_seed42 vs Qwen3-ASR-1.7B|v7h/test_guard|general: -44.85 [-46.91, -42.82] p=0.0002 p_group=0.0002
+- B25_seed42 vs B_seed42|v7h/test_guard|general: +4.19 [+2.49, +6.00] p=0.0002 p_group=0.0002
+- B25_seed42 vs MoulSot-v0.3|v7h/test_guard|general: +25.94 [+24.08, +27.90] p=0.0002 p_group=0.0002
+- B50_seed42 vs B_seed42|v7h/test_guard|general: +1.10 [-0.31, +2.49] p=0.1298 p_group=0.1206
+- B50_seed42 vs MoulSot-v0.3|v7h/test_guard|general: +22.85 [+21.07, +24.66] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed123|v7h/test_guard|general: +5.45 [+3.93, +6.94] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed42|v7h/test_guard|general: +3.94 [+2.39, +5.45] p=0.0002 p_group=0.0002
+- B25_seed123 vs MoulSot-v0.3|v7h/test_guard|general: +25.69 [+23.92, +27.49] p=0.0002 p_group=0.0002
+- B50_seed123 vs B_seed123|v7h/test_guard|general: +1.82 [+0.50, +3.11] p=0.0074 p_group=0.0078
+- B50_seed123 vs B_seed42|v7h/test_guard|general: +0.31 [-1.04, +1.63] p=0.6572 p_group=0.6322
+- B50_seed123 vs MoulSot-v0.3|v7h/test_guard|general: +22.06 [+20.31, +23.83] p=0.0002 p_group=0.0002
+- B_seed123 vs MoulSot-v0.3|v7h/test_guard|general: +20.24 [+18.48, +22.01] p=0.0002 p_group=0.0002
+- B25_seed2026 vs B_seed2026|v7h/test_guard|general: +4.02 [+2.47, +5.51] p=0.0002 p_group=0.0002
+- B25_seed2026 vs B_seed42|v7h/test_guard|general: +4.34 [+2.83, +5.83] p=0.0002 p_group=0.0002
+- B25_seed2026 vs MoulSot-v0.3|v7h/test_guard|general: +26.09 [+24.38, +27.86] p=0.0002 p_group=0.0002
+- B50_seed2026 vs B_seed2026|v7h/test_guard|general: +0.87 [-0.53, +2.27] p=0.2354 p_group=0.2262
+- B50_seed2026 vs B_seed42|v7h/test_guard|general: +1.18 [-0.16, +2.47] p=0.0906 p_group=0.0754
+- B50_seed2026 vs MoulSot-v0.3|v7h/test_guard|general: +22.93 [+21.22, +24.70] p=0.0002 p_group=0.0002
+- B_seed2026 vs MoulSot-v0.3|v7h/test_guard|general: +22.06 [+20.20, +23.97] p=0.0002 p_group=0.0002
+- A_seed42 vs MoulSot-v0.3|v7h/test_guard|all: +7.65 [+4.27, +11.29] p=0.0002 p_group=0.1984
+- B_seed42 vs MoulSot-v0.3|v7h/test_guard|all: +13.74 [+11.97, +15.57] p=0.0002 p_group=0.0002
+- E_seed42 vs MoulSot-v0.3|v7h/test_guard|all: -3.05 [-4.75, -1.22] p=0.0014 p_group=0.0768
+- E_seed123 vs MoulSot-v0.3|v7h/test_guard|all: -4.92 [-6.30, -3.46] p=0.0002 p_group=0.0002
+- E_seed2026 vs MoulSot-v0.3|v7h/test_guard|all: -5.23 [-7.26, -2.85] p=0.0002 p_group=0.0184
+- Q_seed42 vs MoulSot-v0.3|v7h/test_guard|all: -2.30 [-3.76, -0.88] p=0.0014 p_group=0.0412
+- Q_seed123 vs MoulSot-v0.3|v7h/test_guard|all: -4.26 [-5.68, -2.82] p=0.0002 p_group=0.0002
+- Q_seed2026 vs MoulSot-v0.3|v7h/test_guard|all: -4.50 [-6.00, -3.03] p=0.0002 p_group=0.0002
+- E_seed42 vs B_seed42|v7h/test_guard|all: -16.79 [-18.60, -14.95] p=0.0002 p_group=0.0002
+- Q_seed42 vs E_seed42|v7h/test_guard|all: +0.75 [-0.80, +2.22] p=0.333 p_group=0.4598
+- E_seed42 vs A_seed42|v7h/test_guard|all: -10.69 [-14.04, -7.46] p=0.0002 p_group=0.0442
+- E_seed123 vs B_seed42|v7h/test_guard|all: -18.66 [-20.28, -17.08] p=0.0002 p_group=0.0002
+- Q_seed123 vs E_seed123|v7h/test_guard|all: +0.65 [-0.62, +1.89] p=0.303 p_group=0.3104
+- E_seed123 vs A_seed42|v7h/test_guard|all: -12.56 [-15.97, -9.40] p=0.0002 p_group=0.0254
+- E_seed2026 vs B_seed42|v7h/test_guard|all: -18.97 [-21.24, -16.44] p=0.0002 p_group=0.0002
+- Q_seed2026 vs E_seed2026|v7h/test_guard|all: +0.72 [-1.22, +2.38] p=0.4184 p_group=0.4904
+- E_seed2026 vs A_seed42|v7h/test_guard|all: -12.87 [-15.70, -10.24] p=0.0002 p_group=0.001
+- Q_seed42 vs Qwen3-ASR-1.7B|v7h/test_guard|all: -45.71 [-47.51, -43.91] p=0.0002 p_group=0.0002
+- B25_seed42 vs B_seed42|v7h/test_guard|all: +4.28 [+2.92, +5.68] p=0.0002 p_group=0.0002
+- B25_seed42 vs MoulSot-v0.3|v7h/test_guard|all: +18.02 [+16.17, +19.84] p=0.0002 p_group=0.0002
+- B50_seed42 vs B_seed42|v7h/test_guard|all: +1.46 [+0.28, +2.64] p=0.0164 p_group=0.0438
+- B50_seed42 vs MoulSot-v0.3|v7h/test_guard|all: +15.20 [+13.47, +16.97] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed123|v7h/test_guard|all: +5.62 [+4.41, +6.86] p=0.0002 p_group=0.0002
+- B25_seed123 vs B_seed42|v7h/test_guard|all: +4.41 [+3.17, +5.64] p=0.0002 p_group=0.0002
+- B25_seed123 vs MoulSot-v0.3|v7h/test_guard|all: +18.16 [+16.37, +19.97] p=0.0002 p_group=0.0002
+- B50_seed123 vs B_seed123|v7h/test_guard|all: +2.30 [+1.24, +3.33] p=0.0002 p_group=0.0004
+- B50_seed123 vs B_seed42|v7h/test_guard|all: +1.10 [-0.01, +2.19] p=0.0516 p_group=0.1142
+- B50_seed123 vs MoulSot-v0.3|v7h/test_guard|all: +14.84 [+13.15, +16.51] p=0.0002 p_group=0.0002
+- B_seed123 vs MoulSot-v0.3|v7h/test_guard|all: +12.54 [+10.78, +14.32] p=0.0002 p_group=0.0002
+- B25_seed2026 vs B_seed2026|v7h/test_guard|all: +4.87 [+3.65, +6.09] p=0.0002 p_group=0.0002
+- B25_seed2026 vs B_seed42|v7h/test_guard|all: +4.92 [+3.68, +6.14] p=0.0002 p_group=0.0002
+- B25_seed2026 vs MoulSot-v0.3|v7h/test_guard|all: +18.66 [+16.94, +20.38] p=0.0002 p_group=0.0002
+- B50_seed2026 vs B_seed2026|v7h/test_guard|all: +1.44 [+0.34, +2.55] p=0.0102 p_group=0.035
+- B50_seed2026 vs B_seed42|v7h/test_guard|all: +1.49 [+0.39, +2.59] p=0.0086 p_group=0.009
+- B50_seed2026 vs MoulSot-v0.3|v7h/test_guard|all: +15.23 [+13.53, +16.93] p=0.0002 p_group=0.0002
+- B_seed2026 vs MoulSot-v0.3|v7h/test_guard|all: +13.79 [+12.01, +15.60] p=0.0002 p_group=0.0002
+- E_seed42 vs C_seed42 (v7)|v7/test_guard|b2b: +1.23 [-0.40, +2.88] p=0.1468 p_group=0.584
+- E_seed123 vs C_seed42 (v7)|v7/test_guard|b2b: +4.79 [+2.86, +6.90] p=0.0002 p_group=0.0002
+- E_seed2026 vs C_seed42 (v7)|v7/test_guard|b2b: +3.45 [+1.61, +5.39] p=0.0002 p_group=0.0002
+- E_seed42 vs C_seed42 (v7)|v7/test_guard|general: +3.66 [+0.40, +8.32] p=0.0152 p_group=0.0318
+- E_seed123 vs C_seed42 (v7)|v7/test_guard|general: +2.85 [+1.60, +4.11] p=0.0002 p_group=0.0002
+- E_seed2026 vs C_seed42 (v7)|v7/test_guard|general: -0.02 [-1.10, +1.07] p=1.0 p_group=0.9872
+- E_seed42 vs C_seed42 (v7)|v7/test_guard|all: +2.92 [+0.57, +6.29] p=0.0046 p_group=0.0316
+- E_seed123 vs C_seed42 (v7)|v7/test_guard|all: +3.44 [+2.40, +4.52] p=0.0002 p_group=0.0002
+- E_seed2026 vs C_seed42 (v7)|v7/test_guard|all: +1.03 [+0.06, +1.99] p=0.038 p_group=0.206
+
+## Holm (Table 7 columns)
+- test|b2b: {'B_seed42': 0.013, 'E_seed42': 0.6402, 'E_seed123': 0.8112, 'E_seed2026': 0.9616, 'Q_seed42': 0.0536, 'Q_seed123': 0.0014, 'Q_seed2026': 0.006}
+- test|general: {'B_seed42': 0.0014, 'E_seed42': 0.1308, 'E_seed123': 0.0014, 'E_seed2026': 0.2918, 'Q_seed42': 0.1308, 'Q_seed123': 0.0014, 'Q_seed2026': 0.0014}
+- test_guard|b2b: {'B_seed42': 0.0078, 'E_seed42': 0.0078, 'E_seed123': 0.0056, 'E_seed2026': 0.0014, 'Q_seed42': 0.0134, 'Q_seed123': 0.0014, 'Q_seed2026': 0.005}
+- test_guard|general: {'B_seed42': 0.0014, 'E_seed42': 0.0872, 'E_seed123': 0.0014, 'E_seed2026': 0.0228, 'Q_seed42': 0.0872, 'Q_seed123': 0.0014, 'Q_seed2026': 0.0014}
+
+## Harmonisation
+- A_seed42|val_guard|b2b: {'diff': np.float64(-0.57), 'lo': np.float64(-12.0), 'hi': np.float64(6.43), 'p': np.float64(0.991), 'p_group': np.float64(0.7976), 'groups': 3, 'WER_v7': np.float64(65.82), 'WER_v7h': np.float64(66.39), 'LER_v7': 56.24, 'LER_v7h': 57.64, 'french_SER_v7': 67.63, 'french_SER_v7h': 44.47}
+- A_seed42|val_guard|general: {'diff': np.float64(1.63), 'lo': np.float64(0.55), 'hi': np.float64(2.7), 'p': np.float64(0.0016), 'p_group': np.float64(0.0024), 'groups': 1180, 'WER_v7': np.float64(25.24), 'WER_v7h': np.float64(23.61), 'LER_v7': 24.76, 'LER_v7h': 23.09, 'french_SER_v7': 91.67, 'french_SER_v7h': 2.82}
+- A_seed42|val_guard|all: {'diff': np.float64(0.99), 'lo': np.float64(-2.51), 'hi': np.float64(3.25), 'p': np.float64(0.4606), 'p_group': np.float64(0.6028), 'groups': 1183, 'WER_v7': np.float64(36.99), 'WER_v7h': np.float64(36.0), 'LER_v7': 33.87, 'LER_v7h': 33.1, 'french_SER_v7': 68.62, 'french_SER_v7h': 37.92}
+- B_seed123|val_guard|b2b: {'diff': np.float64(-0.31), 'lo': np.float64(-2.15), 'hi': np.float64(1.71), 'p': np.float64(0.745), 'p_group': np.float64(0.08), 'groups': 3, 'WER_v7': np.float64(35.9), 'WER_v7h': np.float64(36.2), 'LER_v7': 30.84, 'LER_v7h': 30.36, 'french_SER_v7': 12.83, 'french_SER_v7h': 14.68}
+- B_seed123|val_guard|general: {'diff': np.float64(3.56), 'lo': np.float64(2.08), 'hi': np.float64(5.1), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1180, 'WER_v7': np.float64(53.04), 'WER_v7h': np.float64(49.48), 'LER_v7': 49.02, 'LER_v7h': 45.69, 'french_SER_v7': 16.28, 'french_SER_v7h': 7.55}
+- B_seed123|val_guard|all: {'diff': np.float64(2.44), 'lo': np.float64(1.24), 'hi': np.float64(3.7), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1183, 'WER_v7': np.float64(48.08), 'WER_v7h': np.float64(45.64), 'LER_v7': 43.75, 'LER_v7h': 41.25, 'french_SER_v7': 13.0, 'french_SER_v7h': 14.25}
+- B_seed2026|val_guard|b2b: {'diff': np.float64(3.16), 'lo': np.float64(1.33), 'hi': np.float64(5.2), 'p': np.float64(0.0004), 'p_group': np.float64(0.076), 'groups': 3, 'WER_v7': np.float64(34.84), 'WER_v7h': np.float64(31.68), 'LER_v7': 30.58, 'LER_v7h': 28.43, 'french_SER_v7': 10.3, 'french_SER_v7h': 7.44}
+- B_seed2026|val_guard|general: {'diff': np.float64(0.88), 'lo': np.float64(-0.26), 'hi': np.float64(1.98), 'p': np.float64(0.148), 'p_group': np.float64(0.1378), 'groups': 1180, 'WER_v7': np.float64(51.16), 'WER_v7h': np.float64(50.29), 'LER_v7': 47.37, 'LER_v7h': 46.49, 'french_SER_v7': 7.14, 'french_SER_v7h': 8.16}
+- B_seed2026|val_guard|all: {'diff': np.float64(1.54), 'lo': np.float64(0.56), 'hi': np.float64(2.5), 'p': np.float64(0.002), 'p_group': np.float64(0.0492), 'groups': 1183, 'WER_v7': np.float64(46.44), 'WER_v7h': np.float64(44.9), 'LER_v7': 42.51, 'LER_v7h': 41.26, 'french_SER_v7': 10.15, 'french_SER_v7h': 7.48}
+- B_seed42|val_guard|b2b: {'diff': np.float64(-0.4), 'lo': np.float64(-2.95), 'hi': np.float64(2.03), 'p': np.float64(0.7584), 'p_group': np.float64(0.5222), 'groups': 3, 'WER_v7': np.float64(36.2), 'WER_v7h': np.float64(36.6), 'LER_v7': 32.21, 'LER_v7h': 31.59, 'french_SER_v7': 10.53, 'french_SER_v7h': 12.81}
+- B_seed42|val_guard|general: {'diff': np.float64(2.01), 'lo': np.float64(0.68), 'hi': np.float64(3.31), 'p': np.float64(0.0028), 'p_group': np.float64(0.0048), 'groups': 1180, 'WER_v7': np.float64(51.9), 'WER_v7h': np.float64(49.89), 'LER_v7': 48.05, 'LER_v7h': 46.08, 'french_SER_v7': 7.14, 'french_SER_v7h': 8.93}
+- B_seed42|val_guard|all: {'diff': np.float64(1.31), 'lo': np.float64(0.11), 'hi': np.float64(2.46), 'p': np.float64(0.032), 'p_group': np.float64(0.0116), 'groups': 1183, 'WER_v7': np.float64(47.35), 'WER_v7h': np.float64(46.04), 'LER_v7': 43.46, 'LER_v7h': 41.89, 'french_SER_v7': 10.36, 'french_SER_v7h': 12.56}
+- E_seed123|val_guard|b2b: {'diff': np.float64(11.73), 'lo': np.float64(9.21), 'hi': np.float64(14.37), 'p': 0.0002, 'p_group': np.float64(0.079), 'groups': 3, 'WER_v7': np.float64(43.15), 'WER_v7h': np.float64(31.41), 'LER_v7': 33.61, 'LER_v7h': 25.83, 'french_SER_v7': 28.36, 'french_SER_v7h': 12.68}
+- E_seed123|val_guard|general: {'diff': np.float64(3.35), 'lo': np.float64(2.18), 'hi': np.float64(4.54), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1180, 'WER_v7': np.float64(28.23), 'WER_v7h': np.float64(24.88), 'LER_v7': 27.73, 'LER_v7h': 24.38, 'french_SER_v7': 91.67, 'french_SER_v7h': 1.3}
+- E_seed123|val_guard|all: {'diff': np.float64(5.77), 'lo': np.float64(4.63), 'hi': np.float64(6.93), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1183, 'WER_v7': np.float64(32.55), 'WER_v7h': np.float64(26.77), 'LER_v7': 29.43, 'LER_v7h': 24.8, 'french_SER_v7': 29.45, 'french_SER_v7h': 11.7}
+- E_seed2026|val_guard|b2b: {'diff': np.float64(12.79), 'lo': np.float64(10.27), 'hi': np.float64(15.44), 'p': 0.0002, 'p_group': 0.0002, 'groups': 3, 'WER_v7': np.float64(41.74), 'WER_v7h': np.float64(28.95), 'LER_v7': 31.72, 'LER_v7h': 24.6, 'french_SER_v7': 29.84, 'french_SER_v7h': 9.41}
+- E_seed2026|val_guard|general: {'diff': np.float64(3.33), 'lo': np.float64(2.19), 'hi': np.float64(4.51), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1180, 'WER_v7': np.float64(26.42), 'WER_v7h': np.float64(23.09), 'LER_v7': 26.03, 'LER_v7h': 22.72, 'french_SER_v7': 100.0, 'french_SER_v7h': 1.41}
+- E_seed2026|val_guard|all: {'diff': np.float64(6.07), 'lo': np.float64(4.96), 'hi': np.float64(7.2), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1183, 'WER_v7': np.float64(30.86), 'WER_v7h': np.float64(24.79), 'LER_v7': 27.68, 'LER_v7h': 23.26, 'french_SER_v7': 30.75, 'french_SER_v7h': 8.76}
+- E_seed42|val_guard|b2b: {'diff': np.float64(4.44), 'lo': np.float64(2.46), 'hi': np.float64(6.4), 'p': 0.0002, 'p_group': np.float64(0.0678), 'groups': 3, 'WER_v7': np.float64(41.3), 'WER_v7h': np.float64(36.86), 'LER_v7': 32.34, 'LER_v7h': 28.91, 'french_SER_v7': 27.93, 'french_SER_v7h': 20.98}
+- E_seed42|val_guard|general: {'diff': np.float64(0.52), 'lo': np.float64(-0.42), 'hi': np.float64(1.45), 'p': np.float64(0.2774), 'p_group': np.float64(0.2828), 'groups': 1180, 'WER_v7': np.float64(26.21), 'WER_v7h': np.float64(25.69), 'LER_v7': 25.73, 'LER_v7h': 25.3, 'french_SER_v7': 100.0, 'french_SER_v7h': 5.97}
+- E_seed42|val_guard|all: {'diff': np.float64(1.65), 'lo': np.float64(0.76), 'hi': np.float64(2.54), 'p': np.float64(0.0004), 'p_group': np.float64(0.098), 'groups': 1183, 'WER_v7': np.float64(30.58), 'WER_v7h': np.float64(28.92), 'LER_v7': 27.64, 'LER_v7h': 26.34, 'french_SER_v7': 29.14, 'french_SER_v7h': 19.76}
+- Q_seed123|val_guard|b2b: {'diff': np.float64(1.98), 'lo': np.float64(-0.18), 'hi': np.float64(4.23), 'p': np.float64(0.08), 'p_group': np.float64(0.0818), 'groups': 3, 'WER_v7': np.float64(26.27), 'WER_v7h': np.float64(24.3), 'LER_v7': 24.3, 'LER_v7h': 22.32, 'french_SER_v7': 3.93, 'french_SER_v7h': 3.84}
+- Q_seed123|val_guard|general: {'diff': np.float64(1.52), 'lo': np.float64(0.39), 'hi': np.float64(2.66), 'p': np.float64(0.0088), 'p_group': np.float64(0.01), 'groups': 1180, 'WER_v7': np.float64(25.74), 'WER_v7h': np.float64(24.22), 'LER_v7': 25.28, 'LER_v7h': 23.85, 'french_SER_v7': 75.0, 'french_SER_v7h': 0.0}
+- Q_seed123|val_guard|all: {'diff': np.float64(1.65), 'lo': np.float64(0.62), 'hi': np.float64(2.69), 'p': np.float64(0.001), 'p_group': np.float64(0.0032), 'groups': 1183, 'WER_v7': np.float64(25.9), 'WER_v7h': np.float64(24.24), 'LER_v7': 24.99, 'LER_v7h': 23.4, 'french_SER_v7': 4.6, 'french_SER_v7h': 3.55}
+- Q_seed2026|val_guard|b2b: {'diff': np.float64(0.35), 'lo': np.float64(-1.54), 'hi': np.float64(2.2), 'p': np.float64(0.7366), 'p_group': np.float64(0.0786), 'groups': 3, 'WER_v7': np.float64(25.79), 'WER_v7h': np.float64(25.44), 'LER_v7': 24.17, 'LER_v7h': 23.55, 'french_SER_v7': 2.86, 'french_SER_v7h': 3.33}
+- Q_seed2026|val_guard|general: {'diff': np.float64(2.7), 'lo': np.float64(1.53), 'hi': np.float64(3.88), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1180, 'WER_v7': np.float64(26.66), 'WER_v7h': np.float64(23.95), 'LER_v7': 26.15, 'LER_v7h': 23.58, 'french_SER_v7': 75.0, 'french_SER_v7h': 1.39}
+- Q_seed2026|val_guard|all: {'diff': np.float64(2.02), 'lo': np.float64(1.03), 'hi': np.float64(3.01), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1183, 'WER_v7': np.float64(26.41), 'WER_v7h': np.float64(24.38), 'LER_v7': 25.58, 'LER_v7h': 23.57, 'french_SER_v7': 3.88, 'french_SER_v7h': 3.18}
+- Q_seed42|val_guard|b2b: {'diff': np.float64(-4.17), 'lo': np.float64(-6.7), 'hi': np.float64(-1.77), 'p': np.float64(0.0004), 'p_group': np.float64(0.5876), 'groups': 3, 'WER_v7': np.float64(24.91), 'WER_v7h': np.float64(29.09), 'LER_v7': 23.51, 'LER_v7h': 25.79, 'french_SER_v7': 2.51, 'french_SER_v7h': 6.6}
+- Q_seed42|val_guard|general: {'diff': np.float64(-1.63), 'lo': np.float64(-2.91), 'hi': np.float64(-0.36), 'p': np.float64(0.013), 'p_group': np.float64(0.0138), 'groups': 1180, 'WER_v7': np.float64(25.83), 'WER_v7h': np.float64(27.46), 'LER_v7': 25.47, 'LER_v7h': 27.05, 'french_SER_v7': 83.33, 'french_SER_v7h': 1.49}
+- Q_seed42|val_guard|all: {'diff': np.float64(-2.37), 'lo': np.float64(-3.49), 'hi': np.float64(-1.23), 'p': np.float64(0.0002), 'p_group': np.float64(0.0088), 'groups': 1183, 'WER_v7': np.float64(25.57), 'WER_v7h': np.float64(27.93), 'LER_v7': 24.9, 'LER_v7h': 26.69, 'french_SER_v7': 3.09, 'french_SER_v7h': 6.21}
+- A_seed42|test_guard|b2b: {'diff': np.float64(1.67), 'lo': np.float64(-3.19), 'hi': np.float64(6.49), 'p': np.float64(0.5056), 'p_group': np.float64(0.5846), 'groups': 3, 'WER_v7': np.float64(63.97), 'WER_v7h': np.float64(62.31), 'LER_v7': 61.32, 'LER_v7h': 59.76, 'french_SER_v7': 4.64, 'french_SER_v7h': 2.83}
+- A_seed42|test_guard|general: {'diff': np.float64(-2.07), 'lo': np.float64(-4.72), 'hi': np.float64(0.25), 'p': np.float64(0.0852), 'p_group': np.float64(0.652), 'groups': 1155, 'WER_v7': np.float64(29.11), 'WER_v7h': np.float64(31.18), 'LER_v7': 28.7, 'LER_v7h': 30.92, 'french_SER_v7': 23.4, 'french_SER_v7h': 1.57}
+- A_seed42|test_guard|all: {'diff': np.float64(-0.94), 'lo': np.float64(-3.29), 'hi': np.float64(1.26), 'p': np.float64(0.43), 'p_group': np.float64(0.7334), 'groups': 1158, 'WER_v7': np.float64(39.65), 'WER_v7h': np.float64(40.59), 'LER_v7': 38.56, 'LER_v7h': 39.64, 'french_SER_v7': 6.26, 'french_SER_v7h': 2.61}
+- B_seed123|test_guard|b2b: {'diff': np.float64(1.29), 'lo': np.float64(0.04), 'hi': np.float64(2.55), 'p': np.float64(0.0446), 'p_group': 0.0002, 'groups': 3, 'WER_v7': np.float64(31.55), 'WER_v7h': np.float64(30.26), 'LER_v7': 30.07, 'LER_v7h': 29.09, 'french_SER_v7': 1.83, 'french_SER_v7h': 1.47}
+- B_seed123|test_guard|general: {'diff': np.float64(3.55), 'lo': np.float64(1.28), 'hi': np.float64(6.62), 'p': np.float64(0.0002), 'p_group': 0.0002, 'groups': 1155, 'WER_v7': np.float64(55.63), 'WER_v7h': np.float64(52.08), 'LER_v7': 52.34, 'LER_v7h': 48.87, 'french_SER_v7': 7.45, 'french_SER_v7h': 6.54}
+- B_seed123|test_guard|all: {'diff': np.float64(2.87), 'lo': np.float64(1.27), 'hi': np.float64(5.01), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1158, 'WER_v7': np.float64(48.35), 'WER_v7h': np.float64(45.48), 'LER_v7': 45.61, 'LER_v7h': 42.89, 'french_SER_v7': 2.38, 'french_SER_v7h': 2.02}
+- B_seed2026|test_guard|b2b: {'diff': np.float64(1.74), 'lo': np.float64(0.48), 'hi': np.float64(3.05), 'p': np.float64(0.0072), 'p_group': 0.0002, 'groups': 3, 'WER_v7': np.float64(31.93), 'WER_v7h': np.float64(30.19), 'LER_v7': 30.68, 'LER_v7h': 29.16, 'french_SER_v7': 1.87, 'french_SER_v7h': 0.7}
+- B_seed2026|test_guard|general: {'diff': np.float64(-0.66), 'lo': np.float64(-1.8), 'hi': np.float64(0.51), 'p': np.float64(0.2676), 'p_group': np.float64(0.2406), 'groups': 1155, 'WER_v7': np.float64(53.24), 'WER_v7h': np.float64(53.9), 'LER_v7': 50.02, 'LER_v7h': 50.76, 'french_SER_v7': 6.67, 'french_SER_v7h': 3.92}
+- B_seed2026|test_guard|all: {'diff': np.float64(0.07), 'lo': np.float64(-0.81), 'hi': np.float64(0.98), 'p': np.float64(0.8834), 'p_group': np.float64(0.9358), 'groups': 1158, 'WER_v7': np.float64(46.8), 'WER_v7h': np.float64(46.73), 'LER_v7': 44.18, 'LER_v7h': 44.23, 'french_SER_v7': 2.39, 'french_SER_v7h': 1.04}
+- B_seed42|test_guard|b2b: {'diff': np.float64(2.46), 'lo': np.float64(0.52), 'hi': np.float64(4.37), 'p': np.float64(0.0152), 'p_group': np.float64(0.3008), 'groups': 3, 'WER_v7': np.float64(33.22), 'WER_v7h': np.float64(30.75), 'LER_v7': 31.74, 'LER_v7h': 29.92, 'french_SER_v7': 1.74, 'french_SER_v7h': 0.8}
+- B_seed42|test_guard|general: {'diff': np.float64(1.43), 'lo': np.float64(0.07), 'hi': np.float64(2.77), 'p': np.float64(0.0434), 'p_group': np.float64(0.0274), 'groups': 1155, 'WER_v7': np.float64(55.02), 'WER_v7h': np.float64(53.59), 'LER_v7': 51.86, 'LER_v7h': 50.5, 'french_SER_v7': 8.08, 'french_SER_v7h': 7.0}
+- B_seed42|test_guard|all: {'diff': np.float64(1.74), 'lo': np.float64(0.62), 'hi': np.float64(2.89), 'p': np.float64(0.0022), 'p_group': np.float64(0.0206), 'groups': 1158, 'WER_v7': np.float64(48.43), 'WER_v7h': np.float64(46.69), 'LER_v7': 45.78, 'LER_v7h': 44.28, 'french_SER_v7': 2.39, 'french_SER_v7h': 1.43}
+- E_seed123|test_guard|b2b: {'diff': np.float64(5.16), 'lo': np.float64(2.95), 'hi': np.float64(7.58), 'p': 0.0002, 'p_group': 0.0002, 'groups': 3, 'WER_v7': np.float64(35.72), 'WER_v7h': np.float64(30.57), 'LER_v7': 33.33, 'LER_v7h': 28.4, 'french_SER_v7': 2.82, 'french_SER_v7h': 1.39}
+- E_seed123|test_guard|general: {'diff': np.float64(4.78), 'lo': np.float64(3.56), 'hi': np.float64(6.02), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1155, 'WER_v7': np.float64(31.71), 'WER_v7h': np.float64(26.93), 'LER_v7': 31.16, 'LER_v7h': 26.38, 'french_SER_v7': 16.0, 'french_SER_v7h': 1.99}
+- E_seed123|test_guard|all: {'diff': np.float64(4.89), 'lo': np.float64(3.8), 'hi': np.float64(6.03), 'p': 0.0002, 'p_group': 0.0002, 'groups': 1158, 'WER_v7': np.float64(32.92), 'WER_v7h': np.float64(28.03), 'LER_v7': 31.82, 'LER_v7h': 26.99, 'french_SER_v7': 3.93, 'french_SER_v7h': 1.48}
+- E_seed2026|test_guard|b2b: {'diff': np.float64(5.73), 'lo': np.float64(3.7), 'hi': np.float64(7.83), 'p': 0.0002, 'p_group': 0.0002, 'groups': 3, 'WER_v7': np.float64(34.7), 'WER_v7h': np.float64(28.97), 'LER_v7': 32.12, 'LER_v7h': 26.96, 'french_SER_v7': 3.05, 'french_SER_v7h': 1.62}
+- E_seed2026|test_guard|general: {'diff': np.float64(1.79), 'lo': np.float64(-0.97), 'hi': np.float64(3.9), 'p': np.float64(0.1764), 'p_group': np.float64(0.3298), 'groups': 1155, 'WER_v7': np.float64(28.96), 'WER_v7h': np.float64(27.17), 'LER_v7': 28.45, 'LER_v7h': 26.84, 'french_SER_v7': 15.94, 'french_SER_v7h': 0.69}
+- E_seed2026|test_guard|all: {'diff': np.float64(2.98), 'lo': np.float64(0.86), 'hi': np.float64(4.62), 'p': np.float64(0.0076), 'p_group': np.float64(0.0854), 'groups': 1158, 'WER_v7': np.float64(30.7), 'WER_v7h': np.float64(27.72), 'LER_v7': 29.56, 'LER_v7h': 26.88, 'french_SER_v7': 4.08, 'french_SER_v7h': 1.48}
+- E_seed42|test_guard|b2b: {'diff': np.float64(1.55), 'lo': np.float64(-0.34), 'hi': np.float64(3.42), 'p': np.float64(0.1084), 'p_group': np.float64(0.303), 'groups': 3, 'WER_v7': np.float64(32.2), 'WER_v7h': np.float64(30.64), 'LER_v7': 29.58, 'LER_v7h': 28.21, 'french_SER_v7': 3.2, 'french_SER_v7h': 2.08}
+- E_seed42|test_guard|general: {'diff': np.float64(3.09), 'lo': np.float64(-0.48), 'hi': np.float64(7.88), 'p': np.float64(0.1098), 'p_group': np.float64(0.0002), 'groups': 1155, 'WER_v7': np.float64(32.66), 'WER_v7h': np.float64(29.57), 'LER_v7': 32.23, 'LER_v7h': 29.21, 'french_SER_v7': 19.05, 'french_SER_v7h': 3.76}
+- E_seed42|test_guard|all: {'diff': np.float64(2.62), 'lo': np.float64(0.02), 'hi': np.float64(6.09), 'p': np.float64(0.0482), 'p_group': np.float64(0.0004), 'groups': 1158, 'WER_v7': np.float64(32.52), 'WER_v7h': np.float64(29.89), 'LER_v7': 31.43, 'LER_v7h': 28.91, 'french_SER_v7': 4.34, 'french_SER_v7h': 2.3}
+- Q_seed123|test_guard|b2b: {'diff': np.float64(3.07), 'lo': np.float64(0.98), 'hi': np.float64(5.03), 'p': np.float64(0.0048), 'p_group': 0.0002, 'groups': 3, 'WER_v7': np.float64(32.8), 'WER_v7h': np.float64(29.73), 'LER_v7': 30.75, 'LER_v7h': 27.87, 'french_SER_v7': 3.02, 'french_SER_v7h': 1.66}
+- Q_seed123|test_guard|general: {'diff': np.float64(0.85), 'lo': np.float64(-0.29), 'hi': np.float64(2.0), 'p': np.float64(0.1496), 'p_group': np.float64(0.1882), 'groups': 1155, 'WER_v7': np.float64(29.08), 'WER_v7h': np.float64(28.22), 'LER_v7': 28.49, 'LER_v7h': 27.62, 'french_SER_v7': 17.33, 'french_SER_v7h': 2.16}
+- Q_seed123|test_guard|all: {'diff': np.float64(1.52), 'lo': np.float64(0.51), 'hi': np.float64(2.51), 'p': np.float64(0.004), 'p_group': np.float64(0.016), 'groups': 1158, 'WER_v7': np.float64(30.2), 'WER_v7h': np.float64(28.68), 'LER_v7': 29.17, 'LER_v7h': 27.69, 'french_SER_v7': 4.25, 'french_SER_v7h': 1.73}
+- Q_seed2026|test_guard|b2b: {'diff': np.float64(0.91), 'lo': np.float64(-1.23), 'hi': np.float64(3.02), 'p': np.float64(0.4068), 'p_group': np.float64(0.5248), 'groups': 3, 'WER_v7': np.float64(31.21), 'WER_v7h': np.float64(30.3), 'LER_v7': 29.39, 'LER_v7h': 28.93, 'french_SER_v7': 2.3, 'french_SER_v7h': 1.06}
+- Q_seed2026|test_guard|general: {'diff': np.float64(2.38), 'lo': np.float64(1.17), 'hi': np.float64(3.6), 'p': 0.0002, 'p_group': np.float64(0.0002), 'groups': 1155, 'WER_v7': np.float64(30.01), 'WER_v7h': np.float64(27.63), 'LER_v7': 29.41, 'LER_v7h': 27.17, 'french_SER_v7': 13.64, 'french_SER_v7h': 3.01}
+- Q_seed2026|test_guard|all: {'diff': np.float64(1.94), 'lo': np.float64(0.87), 'hi': np.float64(3.02), 'p': np.float64(0.0006), 'p_group': np.float64(0.0006), 'groups': 1158, 'WER_v7': np.float64(30.38), 'WER_v7h': np.float64(28.44), 'LER_v7': 29.4, 'LER_v7h': 27.71, 'french_SER_v7': 3.14, 'french_SER_v7h': 1.33}
+- Q_seed42|test_guard|b2b: {'diff': np.float64(-0.3), 'lo': np.float64(-2.41), 'hi': np.float64(1.88), 'p': np.float64(0.7806), 'p_group': np.float64(0.8246), 'groups': 3, 'WER_v7': np.float64(31.29), 'WER_v7h': np.float64(31.59), 'LER_v7': 29.28, 'LER_v7h': 29.65, 'french_SER_v7': 2.39, 'french_SER_v7h': 1.77}
+- Q_seed42|test_guard|general: {'diff': np.float64(-1.56), 'lo': np.float64(-2.78), 'hi': np.float64(-0.34), 'p': np.float64(0.0116), 'p_group': np.float64(0.0096), 'groups': 1155, 'WER_v7': np.float64(28.67), 'WER_v7h': np.float64(30.23), 'LER_v7': 28.09, 'LER_v7h': 29.57, 'french_SER_v7': 13.89, 'french_SER_v7h': 2.9}
+- Q_seed42|test_guard|all: {'diff': np.float64(-1.18), 'lo': np.float64(-2.23), 'hi': np.float64(-0.12), 'p': np.float64(0.0306), 'p_group': np.float64(0.053), 'groups': 1158, 'WER_v7': np.float64(29.46), 'WER_v7h': np.float64(30.64), 'LER_v7': 28.45, 'LER_v7h': 29.6, 'french_SER_v7': 3.3, 'french_SER_v7h': 1.93}

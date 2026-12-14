@@ -1,0 +1,4 @@
+training_data,vocabulary_types,unseen_test_tokens_pct
+A: general,10164,37.2772089495639
+B: business,4676,12.85551763367463
+E: general + business,13339,10.049298445202883

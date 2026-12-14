@@ -1,0 +1,3 @@
+tokenizer,word_pairs,tokens_per_word_arabic,tokens_per_word_latin,latin_fewer_tokens_pct,latin_more_tokens_pct,byte_fragment_tokens_pct_arabic,byte_fragment_tokens_pct_latin
+Qwen3 (Qwen3-ASR-1.7B),280.0,2.517580872011252,1.7004219409282701,85.35714285714285,2.142857142857143,0.0,0.0
+Whisper (large-v3-turbo),280.0,3.29817158931083,1.7918424753867792,92.85714285714286,1.0714285714285714,0.0,0.0

@@ -1,0 +1,221 @@
+{
+ "margin": 2.0,
+ "tests": {
+  "B25_seed42 vs MoulSot-v0.3|test|b2b": {
+   "diff": -0.27,
+   "ci90": [
+    -2.74,
+    2.25
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": -1.41,
+    "ci90": [
+     -4.06,
+     1.26
+    ],
+    "equivalent": false
+   }
+  },
+  "B25_seed123 vs MoulSot-v0.3|test|b2b": {
+   "diff": 0.76,
+   "ci90": [
+    -1.87,
+    3.46
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": 0.53,
+    "ci90": [
+     -2.68,
+     3.87
+    ],
+    "equivalent": false
+   }
+  },
+  "B25_seed2026 vs MoulSot-v0.3|test|b2b": {
+   "diff": 1.52,
+   "ci90": [
+    -1.09,
+    4.15
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": 1.07,
+    "ci90": [
+     -1.78,
+     4.02
+    ],
+    "equivalent": false
+   }
+  },
+  "B50_seed42 vs MoulSot-v0.3|test|b2b": {
+   "diff": -2.46,
+   "ci90": [
+    -5.05,
+    0.16
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": -3.49,
+    "ci90": [
+     -6.39,
+     -0.67
+    ],
+    "equivalent": false
+   }
+  },
+  "B50_seed123 vs MoulSot-v0.3|test|b2b": {
+   "diff": -1.82,
+   "ci90": [
+    -4.29,
+    0.61
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": -2.21,
+    "ci90": [
+     -5.02,
+     0.68
+    ],
+    "equivalent": false
+   }
+  },
+  "B50_seed2026 vs MoulSot-v0.3|test|b2b": {
+   "diff": -2.54,
+   "ci90": [
+    -4.94,
+    -0.07
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": -2.79,
+    "ci90": [
+     -5.6,
+     -0.04
+    ],
+    "equivalent": false
+   }
+  },
+  "Q_seed42 vs E_seed42|test_guard|b2b": {
+   "diff": 0.95,
+   "ci90": [
+    -1.21,
+    3.09
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": -0.76,
+    "ci90": [
+     -3.32,
+     1.66
+    ],
+    "equivalent": false
+   }
+  },
+  "Q_seed42 vs E_seed42|test_guard|general": {
+   "diff": 0.66,
+   "ci90": [
+    -0.9,
+    2.17
+   ],
+   "equivalent": false
+  },
+  "Q_seed123 vs E_seed123|test_guard|b2b": {
+   "diff": -0.83,
+   "ci90": [
+    -2.71,
+    1.11
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": -2.28,
+    "ci90": [
+     -4.61,
+     -0.15
+    ],
+    "equivalent": false
+   }
+  },
+  "Q_seed123 vs E_seed123|test_guard|general": {
+   "diff": 1.3,
+   "ci90": [
+    0.05,
+    2.49
+   ],
+   "equivalent": false
+  },
+  "Q_seed2026 vs E_seed2026|test_guard|b2b": {
+   "diff": 1.33,
+   "ci90": [
+    -0.76,
+    3.46
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": 0.78,
+    "ci90": [
+     -1.69,
+     3.3
+    ],
+    "equivalent": false
+   }
+  },
+  "Q_seed2026 vs E_seed2026|test_guard|general": {
+   "diff": 0.46,
+   "ci90": [
+    -1.57,
+    2.28
+   ],
+   "equivalent": false
+  },
+  "E_seed42 vs B_seed42|test_guard|b2b": {
+   "diff": -0.11,
+   "ci90": [
+    -1.73,
+    1.53
+   ],
+   "equivalent": true,
+   "balanced": {
+    "diff": -0.61,
+    "ci90": [
+     -2.36,
+     1.1
+    ],
+    "equivalent": false
+   }
+  },
+  "E_seed123 vs B_seed123|test_guard|b2b": {
+   "diff": 0.3,
+   "ci90": [
+    -1.45,
+    2.1
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": -0.3,
+    "ci90": [
+     -2.34,
+     1.85
+    ],
+    "equivalent": false
+   }
+  },
+  "E_seed2026 vs B_seed2026|test_guard|b2b": {
+   "diff": -1.21,
+   "ci90": [
+    -2.78,
+    0.39
+   ],
+   "equivalent": false,
+   "balanced": {
+    "diff": -2.35,
+    "ci90": [
+     -4.1,
+     -0.62
+    ],
+    "equivalent": false
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+system,script,in general training,only in business training,unseen in all training
+A_seed42,Darija (Arabic),47.8,53.3,57.5
+A_seed42,French (Latin),25.0,55.7,46.9
+B_seed42,Darija (Arabic),28.0,36.3,50.9
+B_seed42,French (Latin),7.4,19.4,34.7
+E_seed42,Darija (Arabic),26.0,34.1,50.9
+E_seed42,French (Latin),9.1,21.8,38.8
+E_seed123,Darija (Arabic),25.6,37.8,48.5
+E_seed123,French (Latin),8.5,21.1,38.8
+E_seed2026,Darija (Arabic),24.3,34.8,53.3
+E_seed2026,French (Latin),11.0,20.2,35.7
+MoulSot-v0.3,Darija (Arabic),27.4,40.0,49.1
+MoulSot-v0.3,French (Latin),12.1,41.0,42.9
+Qwen3-ASR-1.7B,Darija (Arabic),66.3,65.9,76.6
+Qwen3-ASR-1.7B,French (Latin),89.0,89.5,91.8
+whisper-large-v3-turbo,Darija (Arabic),70.2,71.1,77.2
+whisper-large-v3-turbo,French (Latin),58.0,75.8,66.3
+Q_seed123,Darija (Arabic),24.7,34.1,50.3
+Q_seed123,French (Latin),11.0,23.0,40.8
+Q_seed2026,Darija (Arabic),25.7,33.3,50.9
+Q_seed2026,French (Latin),11.0,21.3,42.9
+Q_seed42,Darija (Arabic),26.7,35.6,52.1
+Q_seed42,French (Latin),10.2,23.3,41.8

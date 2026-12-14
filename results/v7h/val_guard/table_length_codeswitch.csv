@@ -1,0 +1,201 @@
+table,group,restrict,words_mean,mean_utt_WER,corpus_WER,system
+length,1-2,,1.77,40.8,41.15,A_seed42
+length,3-4,,3.49,29.43,29.86,A_seed42
+length,5-8,,6.23,30.29,30.64,A_seed42
+length,>8,,11.63,40.49,46.83,A_seed42
+code_switch,darija-only,all lengths,4.15,23.19,22.86,A_seed42
+code_switch,code-switched,all lengths,6.88,54.83,57.46,A_seed42
+code_switch,darija-only,>4 words,7.2,22.7,23.27,A_seed42
+code_switch,code-switched,>4 words,8.48,49.12,55.45,A_seed42
+length,1-2,,1.77,63.6,64.37,B25_seed123
+length,3-4,,3.49,53.1,53.42,B25_seed123
+length,5-8,,6.23,50.13,50.25,B25_seed123
+length,>8,,11.63,47.69,47.02,B25_seed123
+code_switch,darija-only,all lengths,4.15,54.22,53.42,B25_seed123
+code_switch,code-switched,all lengths,6.88,50.0,47.07,B25_seed123
+code_switch,darija-only,>4 words,7.2,52.23,52.71,B25_seed123
+code_switch,code-switched,>4 words,8.48,45.85,44.92,B25_seed123
+length,1-2,,1.77,63.8,64.49,B25_seed2026
+length,3-4,,3.49,53.1,53.52,B25_seed2026
+length,5-8,,6.23,49.66,49.68,B25_seed2026
+length,>8,,11.63,47.74,47.26,B25_seed2026
+code_switch,darija-only,all lengths,4.15,54.48,53.82,B25_seed2026
+code_switch,code-switched,all lengths,6.88,49.66,46.72,B25_seed2026
+code_switch,darija-only,>4 words,7.2,52.49,53.27,B25_seed2026
+code_switch,code-switched,>4 words,8.48,45.02,44.23,B25_seed2026
+length,1-2,,1.77,66.2,66.97,B25_seed42
+length,3-4,,3.49,53.3,53.52,B25_seed42
+length,5-8,,6.23,50.02,50.02,B25_seed42
+length,>8,,11.63,48.86,48.2,B25_seed42
+code_switch,darija-only,all lengths,4.15,55.15,53.8,B25_seed42
+code_switch,code-switched,all lengths,6.88,51.33,48.7,B25_seed42
+code_switch,darija-only,>4 words,7.2,51.94,52.61,B25_seed42
+code_switch,code-switched,>4 words,8.48,47.69,46.86,B25_seed42
+length,1-2,,1.77,61.1,61.67,B50_seed123
+length,3-4,,3.49,49.56,49.79,B50_seed123
+length,5-8,,6.23,44.84,44.74,B50_seed123
+length,>8,,11.63,45.1,45.13,B50_seed123
+code_switch,darija-only,all lengths,4.15,50.93,49.31,B50_seed123
+code_switch,code-switched,all lengths,6.88,47.67,45.44,B50_seed123
+code_switch,darija-only,>4 words,7.2,46.91,47.72,B50_seed123
+code_switch,code-switched,>4 words,8.48,43.32,43.34,B50_seed123
+length,1-2,,1.77,63.7,64.49,B50_seed2026
+length,3-4,,3.49,51.48,51.79,B50_seed2026
+length,5-8,,6.23,45.58,45.79,B50_seed2026
+length,>8,,11.63,44.07,43.76,B50_seed2026
+code_switch,darija-only,all lengths,4.15,51.82,49.9,B50_seed2026
+code_switch,code-switched,all lengths,6.88,49.23,45.71,B50_seed2026
+code_switch,darija-only,>4 words,7.2,46.84,47.55,B50_seed2026
+code_switch,code-switched,>4 words,8.48,43.62,42.87,B50_seed2026
+length,1-2,,1.77,61.5,62.01,B50_seed42
+length,3-4,,3.49,49.62,50.16,B50_seed42
+length,5-8,,6.23,46.41,46.43,B50_seed42
+length,>8,,11.63,44.19,43.9,B50_seed42
+code_switch,darija-only,all lengths,4.15,51.14,49.78,B50_seed42
+code_switch,code-switched,all lengths,6.88,48.23,45.35,B50_seed42
+code_switch,darija-only,>4 words,7.2,47.66,48.45,B50_seed42
+code_switch,code-switched,>4 words,8.48,44.33,43.19,B50_seed42
+length,1-2,,1.77,61.2,60.54,B_seed123
+length,3-4,,3.49,46.71,47.06,B_seed123
+length,5-8,,6.23,43.42,43.15,B_seed123
+length,>8,,11.63,41.93,41.59,B_seed123
+code_switch,darija-only,all lengths,4.15,49.96,47.43,B_seed123
+code_switch,code-switched,all lengths,6.88,45.76,42.54,B_seed123
+code_switch,darija-only,>4 words,7.2,45.34,45.7,B_seed123
+code_switch,code-switched,>4 words,8.48,40.63,40.04,B_seed123
+length,1-2,,1.77,54.8,53.55,B_seed2026
+length,3-4,,3.49,47.13,47.53,B_seed2026
+length,5-8,,6.23,43.18,42.88,B_seed2026
+length,>8,,11.63,41.92,41.73,B_seed2026
+code_switch,darija-only,all lengths,4.15,50.13,47.75,B_seed2026
+code_switch,code-switched,all lengths,6.88,44.12,41.74,B_seed2026
+code_switch,darija-only,>4 words,7.2,45.44,45.77,B_seed2026
+code_switch,code-switched,>4 words,8.48,39.97,39.73,B_seed2026
+length,1-2,,1.77,61.4,60.54,B_seed42
+length,3-4,,3.49,48.38,48.63,B_seed42
+length,5-8,,6.23,42.53,42.24,B_seed42
+length,>8,,11.63,43.07,42.96,B_seed42
+code_switch,darija-only,all lengths,4.15,51.22,47.77,B_seed42
+code_switch,code-switched,all lengths,6.88,46.23,43.59,B_seed42
+code_switch,darija-only,>4 words,7.2,44.01,44.58,B_seed42
+code_switch,code-switched,>4 words,8.48,41.85,41.46,B_seed42
+length,1-2,,1.77,30.8,30.55,E_seed123
+length,3-4,,3.49,25.18,25.76,E_seed123
+length,5-8,,6.23,26.06,25.87,E_seed123
+length,>8,,11.63,27.09,27.36,E_seed123
+code_switch,darija-only,all lengths,4.15,24.38,24.3,E_seed123
+code_switch,code-switched,all lengths,6.88,35.89,32.89,E_seed123
+code_switch,darija-only,>4 words,7.2,24.86,25.31,E_seed123
+code_switch,code-switched,>4 words,8.48,30.27,29.93,E_seed123
+length,1-2,,1.77,25.4,25.03,E_seed2026
+length,3-4,,3.49,23.39,23.76,E_seed2026
+length,5-8,,6.23,24.57,24.45,E_seed2026
+length,>8,,11.63,25.55,26.09,E_seed2026
+code_switch,darija-only,all lengths,4.15,22.05,22.24,E_seed2026
+code_switch,code-switched,all lengths,6.88,34.48,31.92,E_seed2026
+code_switch,darija-only,>4 words,7.2,23.19,23.6,E_seed2026
+code_switch,code-switched,>4 words,8.48,29.09,29.19,E_seed2026
+length,1-2,,1.77,34.6,35.17,E_seed42
+length,3-4,,3.49,26.65,27.18,E_seed42
+length,5-8,,6.23,28.33,28.17,E_seed42
+length,>8,,11.63,28.79,28.92,E_seed42
+code_switch,darija-only,all lengths,4.15,24.73,24.87,E_seed42
+code_switch,code-switched,all lengths,6.88,40.42,36.94,E_seed42
+code_switch,darija-only,>4 words,7.2,25.04,25.71,E_seed42
+code_switch,code-switched,>4 words,8.48,36.02,34.43,E_seed42
+length,1-2,,1.77,45.7,46.11,MoulSot-v0.3
+length,3-4,,3.49,29.72,29.86,MoulSot-v0.3
+length,5-8,,6.23,31.13,31.11,MoulSot-v0.3
+length,>8,,11.63,31.75,32.09,MoulSot-v0.3
+code_switch,darija-only,all lengths,4.15,27.67,26.46,MoulSot-v0.3
+code_switch,code-switched,all lengths,6.88,46.42,41.39,MoulSot-v0.3
+code_switch,darija-only,>4 words,7.2,26.16,26.44,MoulSot-v0.3
+code_switch,code-switched,>4 words,8.48,39.93,38.0,MoulSot-v0.3
+length,1-2,,1.77,26.6,25.82,Q_seed123
+length,3-4,,3.49,22.16,22.45,Q_seed123
+length,5-8,,6.23,25.11,24.99,Q_seed123
+length,>8,,11.63,23.31,24.15,Q_seed123
+code_switch,darija-only,all lengths,4.15,22.91,22.71,Q_seed123
+code_switch,code-switched,all lengths,6.88,31.36,29.41,Q_seed123
+code_switch,darija-only,>4 words,7.2,23.67,23.89,Q_seed123
+code_switch,code-switched,>4 words,8.48,27.59,27.46,Q_seed123
+length,1-2,,1.77,27.3,26.94,Q_seed2026
+length,3-4,,3.49,24.22,24.55,Q_seed2026
+length,5-8,,6.23,23.94,23.88,Q_seed2026
+length,>8,,11.63,22.76,23.87,Q_seed2026
+code_switch,darija-only,all lengths,4.15,23.52,22.6,Q_seed2026
+code_switch,code-switched,all lengths,6.88,31.78,30.03,Q_seed2026
+code_switch,darija-only,>4 words,7.2,22.44,22.5,Q_seed2026
+code_switch,code-switched,>4 words,8.48,26.94,27.57,Q_seed2026
+length,1-2,,1.77,31.8,30.78,Q_seed42
+length,3-4,,3.49,27.46,27.71,Q_seed42
+length,5-8,,6.23,27.4,27.32,Q_seed42
+length,>8,,11.63,27.14,27.79,Q_seed42
+code_switch,darija-only,all lengths,4.15,27.33,26.27,Q_seed42
+code_switch,code-switched,all lengths,6.88,35.93,33.2,Q_seed42
+code_switch,darija-only,>4 words,7.2,26.01,26.44,Q_seed42
+code_switch,code-switched,>4 words,8.48,30.78,30.45,Q_seed42
+length,1-2,,1.77,84.6,83.99,Qwen3-ASR-1.7B
+length,3-4,,3.49,79.68,79.6,Qwen3-ASR-1.7B
+length,5-8,,6.23,76.97,77.41,Qwen3-ASR-1.7B
+length,>8,,11.63,77.37,77.88,Qwen3-ASR-1.7B
+code_switch,darija-only,all lengths,4.15,75.97,74.33,Qwen3-ASR-1.7B
+code_switch,code-switched,all lengths,6.88,87.73,85.56,Qwen3-ASR-1.7B
+code_switch,darija-only,>4 words,7.2,73.03,72.8,Qwen3-ASR-1.7B
+code_switch,code-switched,>4 words,8.48,83.26,83.44,Qwen3-ASR-1.7B
+length,1-2,,1.77,39.9,41.38,TaloCreations-whisper-darija
+length,3-4,,3.49,30.8,30.97,TaloCreations-whisper-darija
+length,5-8,,6.23,34.65,35.0,TaloCreations-whisper-darija
+length,>8,,11.63,42.91,44.75,TaloCreations-whisper-darija
+code_switch,darija-only,all lengths,4.15,22.76,22.82,TaloCreations-whisper-darija
+code_switch,code-switched,all lengths,6.88,63.8,61.65,TaloCreations-whisper-darija
+code_switch,darija-only,>4 words,7.2,23.41,23.46,TaloCreations-whisper-darija
+code_switch,code-switched,>4 words,8.48,58.8,59.33,TaloCreations-whisper-darija
+length,1-2,,1.77,35.8,36.87,anaszil-whisper-turbo-darija
+length,3-4,,3.49,27.57,27.66,anaszil-whisper-turbo-darija
+length,5-8,,6.23,30.61,30.91,anaszil-whisper-turbo-darija
+length,>8,,11.63,39.39,41.49,anaszil-whisper-turbo-darija
+code_switch,darija-only,all lengths,4.15,18.23,18.43,anaszil-whisper-turbo-darija
+code_switch,code-switched,all lengths,6.88,62.2,59.18,anaszil-whisper-turbo-darija
+code_switch,darija-only,>4 words,7.2,19.18,19.37,anaszil-whisper-turbo-darija
+code_switch,code-switched,>4 words,8.48,55.34,55.92,anaszil-whisper-turbo-darija
+length,1-2,,1.77,46.1,45.77,boumehdi-wav2vec2-large-xlsr
+length,3-4,,3.49,35.14,35.28,boumehdi-wav2vec2-large-xlsr
+length,5-8,,6.23,38.0,38.42,boumehdi-wav2vec2-large-xlsr
+length,>8,,11.63,48.2,49.43,boumehdi-wav2vec2-large-xlsr
+code_switch,darija-only,all lengths,4.15,30.13,30.22,boumehdi-wav2vec2-large-xlsr
+code_switch,code-switched,all lengths,6.88,60.62,58.92,boumehdi-wav2vec2-large-xlsr
+code_switch,darija-only,>4 words,7.2,30.82,31.53,boumehdi-wav2vec2-large-xlsr
+code_switch,code-switched,>4 words,8.48,56.35,57.08,boumehdi-wav2vec2-large-xlsr
+length,1-2,,1.77,109.5,107.22,whisper-large-v3-turbo
+length,3-4,,3.49,89.88,89.59,whisper-large-v3-turbo
+length,5-8,,6.23,79.6,79.51,whisper-large-v3-turbo
+length,>8,,11.63,79.1,79.44,whisper-large-v3-turbo
+code_switch,darija-only,all lengths,4.15,89.86,82.41,whisper-large-v3-turbo
+code_switch,code-switched,all lengths,6.88,93.3,88.82,whisper-large-v3-turbo
+code_switch,darija-only,>4 words,7.2,75.67,75.28,whisper-large-v3-turbo
+code_switch,code-switched,>4 words,8.48,85.62,84.91,whisper-large-v3-turbo
+length,1-2,,1.77,99.2,98.2,whisper-large-v3
+length,3-4,,3.49,83.41,83.39,whisper-large-v3
+length,5-8,,6.23,75.66,75.79,whisper-large-v3
+length,>8,,11.63,79.78,80.39,whisper-large-v3
+code_switch,darija-only,all lengths,4.15,82.35,77.42,whisper-large-v3
+code_switch,code-switched,all lengths,6.88,91.57,87.85,whisper-large-v3
+code_switch,darija-only,>4 words,7.2,71.67,72.37,whisper-large-v3
+code_switch,code-switched,>4 words,8.48,85.23,84.7,whisper-large-v3
+length,1-2,,1.77,61.5,61.22,ychafiqui-whisper-medium-darija
+length,3-4,,3.49,51.65,52.0,ychafiqui-whisper-medium-darija
+length,5-8,,6.23,56.58,56.58,ychafiqui-whisper-medium-darija
+length,>8,,11.63,58.13,58.55,ychafiqui-whisper-medium-darija
+code_switch,darija-only,all lengths,4.15,47.48,46.69,ychafiqui-whisper-medium-darija
+code_switch,code-switched,all lengths,6.88,76.21,72.7,ychafiqui-whisper-medium-darija
+code_switch,darija-only,>4 words,7.2,47.77,47.22,ychafiqui-whisper-medium-darija
+code_switch,code-switched,>4 words,8.48,71.92,70.39,ychafiqui-whisper-medium-darija
+length,1-2,,1.77,67.2,66.4,ychafiqui-whisper-small-darija
+length,3-4,,3.49,54.27,54.47,ychafiqui-whisper-small-darija
+length,5-8,,6.23,55.07,55.06,ychafiqui-whisper-small-darija
+length,>8,,11.63,59.76,60.54,ychafiqui-whisper-small-darija
+code_switch,darija-only,all lengths,4.15,50.89,48.72,ychafiqui-whisper-small-darija
+code_switch,code-switched,all lengths,6.88,74.43,71.91,ychafiqui-whisper-small-darija
+code_switch,darija-only,>4 words,7.2,47.94,47.55,ychafiqui-whisper-small-darija
+code_switch,code-switched,>4 words,8.48,69.73,69.71,ychafiqui-whisper-small-darija
