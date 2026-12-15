@@ -1,7 +1,7 @@
 # Darija–French speech recognition: harmonisation, training and evaluation code
 
 Code, configuration and public data for the article **“Domain-Adaptive and Latency-Aware Speech Recognition for
-Moroccan Darija–French Code-Switching”** (N. Belaatik, S. Ouahabi, F. Elazzaby).
+Moroccan Darija–French Code-Switching”** (N. Belaatik, F. Elazzaby, S. Ouahabi).
 
 The study adapts Whisper-large-v3-turbo and Qwen3-ASR-1.7B with LoRA to conversational business speech that mixes
 Moroccan Darija and French. Darija is written in Arabic script and French in Latin script. The public DODa corpus writes
